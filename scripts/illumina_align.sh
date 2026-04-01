@@ -1,0 +1,1 @@
+/athena/angsd/scratch/mef3005/share/envs/angsd/bin/STAR-avx2 --runThreadN 8 --genomeDir /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/ucsc_hg38_index --readFilesIn $1 $2 --readFilesCommand zcat --outFileNamePrefix $3 --outSAMtype BAM SortedByCoordinate

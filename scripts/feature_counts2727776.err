@@ -1,0 +1,84 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 4 BAM files                                      ||
+||                                                                            ||
+||                           SGNex_A549_R1.sorted.bam                         ||
+||                           SGNex_A549_R2.sorted.bam                         ||
+||                           SGNex_A549_R3.sorted.bam                         ||
+||                           SGNex_A549_R4.sorted.bam                         ||
+||                                                                            ||
+||             Output file : ont_gene_counts.txt                              ||
+||                 Summary : ont_gene_counts.txt.summary                      ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : gencode.v44.annotation.gtf.gz (GTF)              ||
+||      Dir for temp files : /athena/angsd/scratch/nsd4002/final_project/ ... ||
+||                                                                            ||
+||                 Threads : 8                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file gencode.v44.annotation.gtf.gz ...                     ||
+||    Features : 1649476                                                      ||
+||    Meta-features : 62700                                                   ||
+||    Chromosomes/contigs : 25                                                ||
+||                                                                            ||
+|| Process BAM file SGNex_A549_R1.sorted.bam...                               ||
+||                                                                            ||
+|| WARNING: more than 10 'M' segments were found in CIGAR string.             ||
+|| The exceeding sections are not useed. Please consider to increase maxMOp.  ||
+||                                                                            ||
+||    Switch to the safe mode.                                                ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 791669                                               ||
+||    Successfully assigned alignments : 584057 (73.8%)                       ||
+||    Running time : 0.20 minutes                                             ||
+||                                                                            ||
+|| Process BAM file SGNex_A549_R2.sorted.bam...                               ||
+||    Switch to the safe mode.                                                ||
+||    Switch to the safe mode.                                                ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 0                                                    ||
+||    Successfully assigned alignments : 0                                    ||
+||    Running time : 0.80 minutes                                             ||
+||                                                                            ||
+|| Process BAM file SGNex_A549_R3.sorted.bam...                               ||
+||    Switch to the safe mode.                                                ||
+||    Switch to the safe mode.                                                ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 0                                                    ||
+||    Successfully assigned alignments : 0                                    ||
+||    Running time : 2.50 minutes                                             ||
+||                                                                            ||
+|| Process BAM file SGNex_A549_R4.sorted.bam...                               ||
+||    Switch to the safe mode.                                                ||
+||    Switch to the safe mode.                                                ||
+||    Single-end reads are included.                                          ||
+||    Total alignments : 0                                                    ||
+||    Successfully assigned alignments : 0                                    ||
+||    Running time : 0.67 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/athena/angsd/scratch/n  ||
+|| sd4002/final_project/angsd-final-project/results/ont_gene_counts.txt.summ  ||
+|| ary"                                                                       ||
+||                                                                            ||
+\\============================================================================//
+

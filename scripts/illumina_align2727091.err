@@ -1,0 +1,9 @@
+
+EXITING because of FATAL ERROR: failed reading from temporary file: /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate1_run1__STARtmp//BAMsort/0/47
+Mar 31 17:56:24 ...... FATAL ERROR, exiting
+
+EXITING because of FATAL ERROR: failed reading from temporary file: /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate3_run1__STARtmp//BAMsort/0/46
+Mar 31 18:33:31 ...... FATAL ERROR, exiting
+
+EXITING because of FATAL ERROR: failed reading from temporary file: /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate5_run1__STARtmp//BAMsort/0/48
+Mar 31 19:11:32 ...... FATAL ERROR, exiting

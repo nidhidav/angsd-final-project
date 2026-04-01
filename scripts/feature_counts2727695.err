@@ -1,0 +1,42 @@
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.0.6
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 3 BAM files                                      ||
+||                                                                            ||
+||                           SGNex_A549_Illumina_replicate1_run1_Aligned. ... ||
+||                           SGNex_A549_Illumina_replicate3_run1_Aligned. ... ||
+||                           SGNex_A549_Illumina_replicate5_run1_Aligned. ... ||
+||                                                                            ||
+||             Output file : ont_gene_counts.txt                              ||
+||                 Summary : ont_gene_counts.txt.summary                      ||
+||              Paired-end : no                                               ||
+||        Count read pairs : no                                               ||
+||              Annotation : gencode.v44.annotation.gtf.gz (GTF)              ||
+||      Dir for temp files : ./                                               ||
+||                                                                            ||
+||                 Threads : 8                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file gencode.v44.annotation.gtf.gz ...                     ||
+||    Features : 1649476                                                      ||
+||    Meta-features : 62700                                                   ||
+||    Chromosomes/contigs : 25                                                ||
+||                                                                            ||
+|| Process BAM file SGNex_A549_Illumina_replicate1_run1_Aligned.sortedByC ... ||
+ERROR: Paired-end reads were detected in single-end read library : /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate1_run1_Aligned.sortedByCoord.out.bam
+ERROR: Paired-end reads were detected in single-end read library : /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate1_run1_Aligned.sortedByCoord.out.bam

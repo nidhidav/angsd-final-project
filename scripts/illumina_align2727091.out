@@ -1,0 +1,25 @@
+Running STAR for SGNex_A549_Illumina_replicate1_run1
+	/athena/angsd/scratch/mef3005/share/envs/angsd/bin/STAR-avx2 --runThreadN 8 --genomeDir /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/ucsc_hg38_index --readFilesIn /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate1_run1_R1.fastq.gz /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate1_run1_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate1_run1_ --outSAMtype BAM SortedByCoordinate
+	STAR version: 2.7.11a   compiled: 2023-09-15T02:58:53+0000 :/opt/conda/conda-bld/star_1694746407721/work/source
+Mar 31 17:20:40 ..... started STAR run
+Mar 31 17:20:41 ..... loading genome
+Mar 31 17:20:58 ..... started mapping
+Mar 31 17:56:24 ..... finished mapping
+Mar 31 17:56:24 ..... started sorting BAM
+Running STAR for SGNex_A549_Illumina_replicate3_run1
+	/athena/angsd/scratch/mef3005/share/envs/angsd/bin/STAR-avx2 --runThreadN 8 --genomeDir /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/ucsc_hg38_index --readFilesIn /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate3_run1_R1.fastq.gz /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate3_run1_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate3_run1_ --outSAMtype BAM SortedByCoordinate
+	STAR version: 2.7.11a   compiled: 2023-09-15T02:58:53+0000 :/opt/conda/conda-bld/star_1694746407721/work/source
+Mar 31 17:56:24 ..... started STAR run
+Mar 31 17:56:25 ..... loading genome
+Mar 31 17:56:56 ..... started mapping
+Mar 31 18:33:30 ..... finished mapping
+Mar 31 18:33:31 ..... started sorting BAM
+Running STAR for SGNex_A549_Illumina_replicate5_run1
+	/athena/angsd/scratch/mef3005/share/envs/angsd/bin/STAR-avx2 --runThreadN 8 --genomeDir /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/ucsc_hg38_index --readFilesIn /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate5_run1_R1.fastq.gz /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/data/Illumina/SGNex_A549_Illumina_replicate5_run1_R2.fastq.gz --readFilesCommand zcat --outFileNamePrefix /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star/SGNex_A549_Illumina_replicate5_run1_ --outSAMtype BAM SortedByCoordinate
+	STAR version: 2.7.11a   compiled: 2023-09-15T02:58:53+0000 :/opt/conda/conda-bld/star_1694746407721/work/source
+Mar 31 18:33:31 ..... started STAR run
+Mar 31 18:33:31 ..... loading genome
+Mar 31 18:33:53 ..... started mapping
+Mar 31 19:11:31 ..... finished mapping
+Mar 31 19:11:32 ..... started sorting BAM
+All available Illumina pairs processed. Outputs are in /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_star

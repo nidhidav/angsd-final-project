@@ -1,0 +1,13 @@
+application/gzip
+application/gzip
+Analysis complete for SGNex_A549_Illumina_replicate1_run1_R1.fastq.gz
+Analysis complete for SGNex_A549_Illumina_replicate1_run1_R2.fastq.gz
+application/gzip
+application/gzip
+Analysis complete for SGNex_A549_Illumina_replicate3_run1_R1.fastq.gz
+Analysis complete for SGNex_A549_Illumina_replicate3_run1_R2.fastq.gz
+application/gzip
+application/gzip
+Analysis complete for SGNex_A549_Illumina_replicate5_run1_R1.fastq.gz
+Analysis complete for SGNex_A549_Illumina_replicate5_run1_R2.fastq.gz
+All available Illumina pairs processed. Outputs are in /athena/angsd/scratch/nsd4002/final_project/angsd-final-project/results/illumina_fastqc
