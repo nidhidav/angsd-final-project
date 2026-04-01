@@ -1,0 +1,65 @@
+
+ N E X T F L O W   ~  version 25.10.4
+
+Launching `https://github.com/nf-core/nanoseq` [distracted_lovelace] DSL2 - revision: 6e563e5436 [master]
+
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+  nf-core/nanoseq v3.1.0-g6e563e5
+------------------------------------------------------
+Core Nextflow options
+  revision           : master
+  runName            : distracted_lovelace
+  launchDir          : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore
+  workDir            : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work
+  projectDir         : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq
+  userName           : nsd4002
+  profile            : conda
+  configFiles        : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+
+Input/output options
+  input              : samplesheet.csv
+  protocol           : directRNA
+  outdir             : ./results
+
+Demultiplexing options
+  skip_demultiplexing: true
+
+RNA fusion analysis options
+  jaffal_ref_dir     : null
+
+Reference genome options
+  igenomes_base      : s3://ngi-igenomes/igenomes/
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+------------------------------------------------------
+WARN: ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  There is a problem with your Conda configuration!
+
+  You will need to set-up the conda-forge and bioconda channels correctly.
+  Please refer to https://bioconda.github.io/
+  The observed channel order is 
+  [conda-forge, bioconda]
+  but the following channel order is required:
+  [conda-forge, bioconda, defaults]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ERROR ~ DEEPVARIANT module does not support Conda. Please use Docker / Singularity / Podman instead.
+
+ -- Check '.nextflow.log' file for details

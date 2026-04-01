@@ -1,0 +1,407 @@
+
+ N E X T F L O W   ~  version 25.10.4
+
+Launching `https://github.com/nf-core/nanoseq` [festering_northcutt] DSL2 - revision: 6e563e5436 [master]
+
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+  nf-core/nanoseq v3.1.0-g6e563e5
+------------------------------------------------------
+Core Nextflow options
+  revision            : master
+  runName             : festering_northcutt
+  containerEngine     : singularity
+  launchDir           : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore
+  workDir             : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work
+  projectDir          : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq
+  userName            : nsd4002
+  profile             : singularity
+  configFiles         : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+
+Input/output options
+  input               : samplesheet.csv
+  protocol            : directRNA
+  outdir              : ./results
+
+Demultiplexing options
+  skip_demultiplexing : true
+
+RNA fusion analysis options
+  jaffal_ref_dir      : null
+  skip_fusion_analysis: true
+
+Reference genome options
+  igenomes_base       : s3://ngi-igenomes/igenomes/
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+------------------------------------------------------
+WARN: The `echo` directive has been deprecated - use `debug` instead
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 0 of 1
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 0 of 1
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+Pulling Singularity image https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+Pulling Singularity image https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+Pulling Singularity image https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img]
+Staging foreign file: s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC | 0 of 4
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+Pulling Singularity image https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img]
+Staging foreign file: s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+ERROR ~ Error executing process > 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3)'
+
+Caused by:
+  Process requirement exceeds available memory -- req: 42 GB; avail: 32 GB
+
+
+Command executed:
+
+  printf "%s %s\n" SGNex_A549_directRNA_replicate4_run1.fastq.gz SGNex_A549_R3.gz | while read old_name new_name; do
+      [ -f "${new_name}" ] || ln -s $old_name $new_name
+  done
+  fastqc  --threads 6 SGNex_A549_R3.gz
+  
+  cat <<-END_VERSIONS > versions.yml
+  "NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC":
+      fastqc: $( fastqc --version | sed -e "s/FastQC v//g" )
+  END_VERSIONS
+
+Command exit status:
+  -
+
+Command output:
+  (empty)
+
+Work dir:
+  /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/5d/d162ac21be8bc964f680abe249e617
+
+Container:
+  /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+
+ -- Check '.nextflow.log' file for details
+
+executor >  local (1)
+[e4/a86d85] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[5d/d162ac] NFC…TQC:FASTQC (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Downloading plugin nf-amazon@3.4.4
+Pulling Singularity image https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img]
+Staging foreign file: s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa
+Execution cancelled -- Finishing pending tasks before exit
+-[nf-core/nanoseq] Pipeline completed with errors-
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+ERROR ~ Error executing process > 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3)'
+
+Caused by:
+  Process requirement exceeds available memory -- req: 42 GB; avail: 32 GB
+
+
+Command executed:
+
+  printf "%s %s\n" SGNex_A549_directRNA_replicate4_run1.fastq.gz SGNex_A549_R3.gz | while read old_name new_name; do
+      [ -f "${new_name}" ] || ln -s $old_name $new_name
+  done
+  fastqc  --threads 6 SGNex_A549_R3.gz
+  
+  cat <<-END_VERSIONS > versions.yml
+  "NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC":
+      fastqc: $( fastqc --version | sed -e "s/FastQC v//g" )
+  END_VERSIONS
+
+Command exit status:
+  -
+
+Command output:
+  (empty)
+
+Work dir:
+  /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/5d/d162ac21be8bc964f680abe249e617
+
+Container:
+  /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img
+
+Tip: view the complete command output by changing to the process work dir and entering the command `cat .command.out`
+
+ -- Check '.nextflow.log' file for details
+WARN: [NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (3)] Unable to resume cached task -- See log file for details
+WARN: [NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (2)] Unable to resume cached task -- See log file for details
+WARN: [NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (1)] Unable to resume cached task -- See log file for details
+WARN: [NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (4)] Unable to resume cached task -- See log file for details
+Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.16.1--h6899075_1 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.16.1--h6899075_1.img]
+Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.13--h8c37831_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.13--h8c37831_0.img]
+

@@ -1,0 +1,450 @@
+Apr-01 08:59:28.943 [main] DEBUG nextflow.cli.Launcher - $> nextflow run nf-core/nanoseq --input samplesheet.csv --protocol directRNA --skip_demultiplexing --skip_fusion_analysis -profile singularity -c lowmem_fastqc.config -resume
+Apr-01 08:59:29.400 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.4
+Apr-01 08:59:29.447 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/fs01/nsd4002/.nextflow/plugins; core-plugins: nf-amazon@3.4.4,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.5,nf-k8s@1.2.2,nf-tower@1.17.5,nf-wave@1.16.1
+Apr-01 08:59:29.870 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Apr-01 08:59:29.872 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Apr-01 08:59:29.876 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Apr-01 08:59:30.146 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Apr-01 08:59:32.334 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Apr-01 08:59:32.385 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /home/fs01/nsd4002/.nextflow/scm
+Apr-01 08:59:33.724 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/.git/config; branch: null; remote: origin; url: https://github.com/nf-core/nanoseq.git
+Apr-01 08:59:33.903 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Apr-01 08:59:33.934 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/.git/config; branch: null; remote: origin; url: https://github.com/nf-core/nanoseq.git
+Apr-01 08:59:36.557 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+Apr-01 08:59:36.561 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config
+Apr-01 08:59:36.562 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+Apr-01 08:59:36.563 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config
+Apr-01 08:59:36.577 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Apr-01 08:59:38.319 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Apr-01 08:59:38.364 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, denbi_qbic, alice, mjolnir_globe, uppmax, giga, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, vai, czbiohub_aws, jax, roslin, iris, tes, scw, unc_longleaf, tigem, tubingen_apg, apollo, ipop_up, vsc_calcua, pdc_kth, test_nodx_vc, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, mahuika, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, pawsey_nimbus, rki, ucl_myriad, utd_ganymede, test_nodx_rnamod, charliecloud, fred_hutch, seattlechildrens, icr_davros, ceres, munin, arm, rosalind, hasta, cfc, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, biohpc_gen, shifter, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, wustl_htcf, arcc, ceci_dragon2, imperial, maestro, software_license, cannon, genotoul, nci_gadi, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, kaust, alliance_canada, mpcdf, leicester, vsc_ugent, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, computerome, ucd_sonic, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, einstein, ethz_euler, m3c, test_full, imb, ucl_cscluster, tuos_stanage, test_nodx_noaln, test_nodx_stringtie, azurebatch, seadragon, crukmi, csiro_petrichor, qmul_apocrita, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, hki_genie, debug, genouest, cbe, unsw_katana, utd_juno, phoenix, gitpod, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, aws_tower, fsu_draco]
+Apr-01 08:59:38.436 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Apr-01 08:59:38.437 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Apr-01 08:59:38.442 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/fs01/nsd4002/.nextflow/secrets/store.json
+Apr-01 08:59:38.447 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@7d126083] - activable => nextflow.secret.LocalSecretsProvider@7d126083
+Apr-01 08:59:38.463 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Apr-01 08:59:38.464 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/nf-core/nanoseq` [gloomy_monod] DSL2 - revision: 6e563e5436 [master]
+Apr-01 08:59:38.541 [main] DEBUG nextflow.Session - Session UUID: 707503a7-24f7-4136-a327-c42dde6d2f04
+Apr-01 08:59:38.542 [main] DEBUG nextflow.Session - Run name: gloomy_monod
+Apr-01 08:59:38.543 [main] DEBUG nextflow.Session - Executor pool size: 8
+Apr-01 08:59:38.553 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Apr-01 08:59:38.560 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Apr-01 08:59:39.145 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.4 build 11173
+  Created: 10-02-2026 15:17 UTC (10:17 EDT)
+  System: Linux 4.18.0-425.19.2.el8_7.x86_64
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.18-internal+0-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 476086@c0010 [192.168.19.10]
+  CPUs: 8 - Mem: 32 GB (31.5 GB) - Swap: 0 (0)
+Apr-01 08:59:39.217 [main] DEBUG nextflow.Session - Work-dir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work [lustre]
+Apr-01 08:59:39.265 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Apr-01 08:59:39.282 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Apr-01 08:59:39.288 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Apr-01 08:59:39.595 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Apr-01 08:59:39.688 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Apr-01 08:59:40.540 [main] DEBUG nextflow.Session - Session start
+Apr-01 08:59:40.550 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: ./results/pipeline_info/execution_trace_2026-04-01_08-59-37.txt
+Apr-01 08:59:40.558 [main] DEBUG nextflow.Session - Using default localLib path: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib
+Apr-01 08:59:40.564 [main] DEBUG nextflow.Session - Adding to the classpath library: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib
+Apr-01 08:59:40.565 [main] DEBUG nextflow.Session - Adding to the classpath library: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib/nfcore_external_java_deps.jar
+Apr-01 08:59:42.182 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Apr-01 08:59:42.244 [main] INFO  nextflow.Nextflow - 
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/nanoseq v3.1.0-g6e563e5[0m
+-[2m----------------------------------------------------[0m-
+[1mCore Nextflow options[0m
+  [0;34mrevision                  : [0;32mmaster[0m
+  [0;34mrunName                   : [0;32mgloomy_monod[0m
+  [0;34mcontainerEngine           : [0;32msingularity[0m
+  [0;34mlaunchDir                 : [0;32m/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore[0m
+  [0;34mworkDir                   : [0;32m/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work[0m
+  [0;34mprojectDir                : [0;32m/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq[0m
+  [0;34muserName                  : [0;32mnsd4002[0m
+  [0;34mprofile                   : [0;32msingularity[0m
+  [0;34mconfigFiles               : [0;32m/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config, /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config[0m
+
+[1mInput/output options[0m
+  [0;34minput                     : [0;32msamplesheet.csv[0m
+  [0;34mprotocol                  : [0;32mdirectRNA[0m
+  [0;34moutdir                    : [0;32m./results[0m
+
+[1mDemultiplexing options[0m
+  [0;34mskip_demultiplexing       : [0;32mtrue[0m
+
+[1mDifferential analysis options[0m
+  [0;34mskip_differential_analysis: [0;32mtrue[0m
+
+[1mRNA fusion analysis options[0m
+  [0;34mjaffal_ref_dir            : [0;32mnull[0m
+  [0;34mskip_fusion_analysis      : [0;32mtrue[0m
+
+[1mRNA modification analysis options[0m
+  [0;34mskip_modification_analysis: [0;32mtrue[0m
+
+[1mReference genome options[0m
+  [0;34migenomes_base             : [0;32ms3://ngi-igenomes/igenomes/[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+-[2m----------------------------------------------------[0m-
+Apr-01 08:59:48.809 [main] WARN  nextflow.script.dsl.ProcessBuilder - The `echo` directive has been deprecated - use `debug` instead
+Apr-01 08:59:49.268 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Apr-01 08:59:49.271 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMPLESHEET_CHECK` matches process NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Apr-01 08:59:49.278 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.278 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.294 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Apr-01 08:59:49.302 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=32 GB; capacity=3; pollInterval=100ms; dumpInterval=5m
+Apr-01 08:59:49.306 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Apr-01 08:59:49.335 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.425 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Apr-01 08:59:49.426 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NANOPLOT` matches process NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Apr-01 08:59:49.428 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.428 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.429 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.437 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Apr-01 08:59:49.438 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:FASTQC` matches process NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Apr-01 08:59:49.443 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.443 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.444 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.483 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Apr-01 08:59:49.484 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GET_CHROM_SIZES` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Apr-01 08:59:49.487 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.488 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.489 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.498 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Apr-01 08:59:49.499 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GTF2BED` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Apr-01 08:59:49.502 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.503 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.504 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.551 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Apr-01 08:59:49.553 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_FAIDX` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Apr-01 08:59:49.557 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.557 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.559 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.579 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high` for process with name NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Apr-01 08:59:49.580 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MINIMAP2_INDEX` matches process NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Apr-01 08:59:49.584 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.584 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.586 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.640 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Apr-01 08:59:49.641 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MINIMAP2_ALIGN` matches process NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Apr-01 08:59:49.643 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.643 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.644 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.657 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Apr-01 08:59:49.659 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_VIEW_BAM` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Apr-01 08:59:49.661 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.662 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.663 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.670 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Apr-01 08:59:49.672 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_SORT` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Apr-01 08:59:49.677 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.678 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.679 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.685 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Apr-01 08:59:49.686 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_INDEX` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Apr-01 08:59:49.689 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.690 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.690 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.706 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Apr-01 08:59:49.707 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_STATS` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Apr-01 08:59:49.711 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.711 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.712 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.718 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Apr-01 08:59:49.719 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_FLAGSTAT` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Apr-01 08:59:49.722 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.722 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.723 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.727 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Apr-01 08:59:49.728 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_IDXSTATS` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Apr-01 08:59:49.731 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.731 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.732 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.754 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Apr-01 08:59:49.756 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BEDTOOLS_GENOMECOV` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Apr-01 08:59:49.759 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.759 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.760 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.764 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Apr-01 08:59:49.767 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UCSC_BEDGRAPHTOBIGWIG` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Apr-01 08:59:49.771 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.771 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.773 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.787 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Apr-01 08:59:49.789 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BEDTOOLS_BAMBED` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Apr-01 08:59:49.791 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.792 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.793 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.800 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Apr-01 08:59:49.801 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UCSC_BED12TOBIGBED` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Apr-01 08:59:49.804 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.804 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.805 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.886 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Apr-01 08:59:49.887 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BAMBU` matches process NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Apr-01 08:59:49.890 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.890 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.892 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAMBU': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.926 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Apr-01 08:59:49.927 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:CUSTOM_DUMPSOFTWAREVERSIONS` matches process NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Apr-01 08:59:49.930 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.930 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.931 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.967 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Apr-01 08:59:49.968 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MULTIQC` matches process NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Apr-01 08:59:49.971 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Apr-01 08:59:49.971 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Apr-01 08:59:49.972 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:MULTIQC': maxForks=1; fair=false; array=0
+Apr-01 08:59:49.980 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: SNIFFLES_TABIX_VCF, BAMBU, NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT, SAMTOOLS_SORT_INDEX, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX, TABIX_BGZIP, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV, NANOPOLISH_INDEX_EVENTALIGN, M6ANET_DATAPREP, XPORE_DIFFMOD, DEXSEQ, SNIFFLES, GET_JAFFAL_REF, SAMTOOLS_STATS, UNTAR, NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC, NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES, SNIFFLES_SORT_VCF, NFCORE_NANOSEQ:NANOSEQ:MULTIQC, DESEQ2, UCSC_BED12TOBIGBED, GRAPHMAP2_ALIGN, BEDTOOLS_GENOMECOV, PEPPER_MARGIN_DEEPVARIANT, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG, CUTESV, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED, DEEPVARIANT_TABIX_GVCF, DEEPVARIANT, CUTESV_TABIX_VCF, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED, MINIMAP2_INDEX, NANOPLOT, SAMTOOLS_INDEX, DEEPVARIANT_TABIX_VCF, MEDAKA_BGZIP_VCF, FASTQC, TABIX_TABIX, GRAPHMAP2_INDEX, UCSC_BEDGRAPHTOBIGWIG, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED, MULTIQC, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT, GTF2BED, NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS, SAMTOOLS_SORT, BEDTOOLS_BAMBED, STRINGTIE_MERGE, SUBREAD_FEATURECOUNTS, GET_CHROM_SIZES, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS, M6ANET_INFERENCE, JAFFAL, SAMTOOLS_FAIDX, NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN, CUTESV_SORT_VCF, NFCORE_NANOSEQ:NANOSEQ:BAMBU, QCAT, SAMTOOLS_FLAGSTAT, SAMPLESHEET_CHECK, XPORE_DATAPREP, SNIFFLES_BGZIP_VCF, STRINGTIE2, BCFTOOLS_SORT, CUTESV_BGZIP_VCF, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS, SAMTOOLS_VIEW_BAM, MEDAKA_TABIX_VCF, GET_TEST_DATA, NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT, GET_NANOLYSE_FASTA, NANOLYSE, MEDAKA_VARIANT, BAM_RENAME, SAMTOOLS_IDXSTATS, MINIMAP2_ALIGN, CUSTOM_DUMPSOFTWAREVERSIONS
+Apr-01 08:59:49.998 [main] DEBUG nextflow.Session - Igniting dataflow network (39)
+Apr-01 08:59:50.000 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Apr-01 08:59:50.001 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Apr-01 08:59:50.002 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Apr-01 08:59:50.002 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Apr-01 08:59:50.002 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Apr-01 08:59:50.002 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Apr-01 08:59:50.008 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Apr-01 08:59:50.008 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Apr-01 08:59:50.009 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Apr-01 08:59:50.010 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Apr-01 08:59:50.010 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Apr-01 08:59:50.010 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Apr-01 08:59:50.011 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Apr-01 08:59:50.011 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Apr-01 08:59:50.011 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Apr-01 08:59:50.017 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_bc87ae5ad864b5ca: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/ucsc_bedgraphtobigwig.nf
+  Script_392e714dbe8a1df6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/fastqc/main.nf
+  Script_9147fc2e9bf0c6a5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/xpore_diffmod.nf
+  Script_baaa2e5a3f9c0763: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/align_minimap2.nf
+  Script_0c1ca5ef7dc6c642: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bam_rename.nf
+  Script_505ec9861459c120: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/tabix/bgzip/main.nf
+  Script_a68d5feb9279c11c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/m6anet_dataprep.nf
+  Script_fc41373a5d7d5bfa: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bambu.nf
+  Script_c701dffdd78c77be: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_chrom_sizes.nf
+  Script_fc3d4f6b4e02cfe9: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/minimap2_index.nf
+  Script_56314d2c57757f2a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/nanopolish_index_eventalign.nf
+  Script_0d565de2ba87d6c8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/jaffal.nf
+  Script_9f5759e89bdbf53f: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/minimap2_align.nf
+  Script_5f3a0549c5575017: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/qcfastq_nanoplot_fastqc.nf
+  Script_08e8120406c42c87: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/stats/main.nf
+  Script_cb211c549341a328: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/idxstats/main.nf
+  Script_ece15101865d8f4a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/workflows/nanoseq.nf
+  Script_d499d47010ed84a6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/dexseq.nf
+  Script_e332896fb6593c29: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/stringtie2.nf
+  Script_1acc6c07bdc27d33: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/medaka_variant.nf
+  Script_3ed7cdfd5cf5f414: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_nanolyse_fasta.nf
+  Script_9a38ee04b01174ab: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_test_data.nf
+  Script_68530a6b378fbdd4: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/bcftools/sort/main.nf
+  Script_5a936eec0a0d6fae: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_jaffal_ref.nf
+  Script_92c226a4b8189b23: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/ucsc_bed12tobigbed.nf
+  Script_abf9087b1c4fde5e: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/cutesv.nf
+  Script_aa204f00e460a490: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/deepvariant.nf
+  Script_4af3f2569d318659: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/gtf2bed.nf
+  Script_1aa52c5cc59dfaa8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/multiqc.nf
+  Script_a063e9fdaa49ec58: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/nf-core/bam_stats_samtools.nf
+  Script_3e5bd3bd630cb772: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/nanolyse/main.nf
+  Script_813f8bd24f68044c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/flagstat/main.nf
+  Script_622d4b2a91e75ea6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/index/main.nf
+  Script_c45bc812e1d5f5cb: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/sort/main.nf
+  Script_a552269934e8d8de: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/faidx/main.nf
+  Script_71a3b5208ae2d2c1: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/xpore_dataprep.nf
+  Script_dd40e7ee19caedbd: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/tabix/tabix/main.nf
+  Script_756fb404e3a86813: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bedtools_ucsc_bigwig.nf
+  Script_a2889bb270434f37: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/short_variant_calling.nf
+  Script_cdf3da412293fa45: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/untar/main.nf
+  Script_96579e44a6e66cf3: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/main.nf
+  Script_bfc43472a62a96bf: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samplesheet_check.nf
+  Script_400f660dc919fb65: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/align_graphmap2.nf
+  Script_2ebc0fec72e677cc: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/graphmap2_align.nf
+  Script_5b3c40854b745bc1: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/quantify_stringtie_featurecounts.nf
+  Script_73d7fefc55c924d3: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/input_check.nf
+  Script_aa73f213cf4c1a39: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/rna_modifications_xpore_m6anet.nf
+  Script_1410347fabfe4819: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samtools_sort_index.nf
+  Script_09e1dc2cabbac8a7: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/prepare_genome.nf
+  Script_51f1a671ca2d31cc: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bam_sort_index_samtools.nf
+  Script_57e2107c0843bbed: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/deseq2.nf
+  Script_0fe890aec39cf994: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samtools_view_bam.nf
+  Script_470d462c1256120a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/qcat.nf
+  Script_b2317a11268bd508: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/m6anet_inference.nf
+  Script_ac86f64dd61924c5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bedtools_ucsc_bigbed.nf
+  Script_dc576499bdaf05f8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/custom/dumpsoftwareversions/main.nf
+  Script_b1fdbee1932eafb4: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/pepper_margin_deepvariant.nf
+  Script_ee1ef9ec05ecaeb5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/graphmap2_index.nf
+  Script_ec08d50709821cef: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bedtools_bamtobed.nf
+  Script_281ca4766407b903: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/rna_fusions_jaffal.nf
+  Script_0a2bd97c11252c13: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/nanoplot/main.nf
+  Script_71b1bd40ad956ee9: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/subread_featurecounts.nf
+  Script_77c74b582a9f373a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/stringtie/merge/main.nf
+  Script_c5b0da1b34408130: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/differential_deseq2_dexseq.nf
+  Script_dd9e93ab6d097c8c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/structural_variant_calling.nf
+  Script_875bce8dda01a9f7: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bedtools_genomecov.nf
+  Script_3cab1dda38cc3727: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/sniffles.nf
+Apr-01 08:59:50.017 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Apr-01 08:59:50.017 [main] DEBUG nextflow.Session - Session await
+Apr-01 08:59:50.186 [Actor Thread 10] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/python:3.8.3; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-python-3.8.3.img
+Apr-01 08:59:50.208 [Actor Thread 5] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.001 s; external sort time: 0.017 s; total time: 0.018 s
+Apr-01 08:59:50.210 [Actor Thread 5] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Apr-01 08:59:50.210 [Actor Thread 5] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/eeda13859f8903c0056bf20cd990a5fe
+Apr-01 08:59:50.214 [Actor Thread 4] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/bin/check_samplesheet.py
+Apr-01 08:59:50.220 [Actor Thread 5] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/eeda13859f8903c0056bf20cd990a5fe
+Apr-01 08:59:50.229 [Actor Thread 5] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-14582826430849402689
+Apr-01 08:59:50.324 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [39/5b5385] Cached process > NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK (samplesheet.csv)
+Apr-01 08:59:50.379 [Actor Thread 4] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Apr-01 08:59:50.843 [Actor Thread 5] DEBUG n.plugin.HttpPluginRepository - Registry request: https://registry.nextflow.io/api/v1/plugins/dependencies?plugins=nf-amazon%403.4.4&nextflowVersion=25.10.4
+- code: 200
+- body: {"plugins":[{"id":"nf-amazon","releases":[{"version":"3.4.4","url":"https://registry.nextflow.io/api/v1/plugins/nf-amazon/3.4.4/download/nf-amazon-3.4.4.zip","date":"2026-02-10T15:21:20.535204Z","sha512sum":"76c37dc3b526e6d06b7fb5c171cd0679da4a5f7c6545eb16fba4ca5e7d812c60f555fb7a71718955a93aa02a22fec73b0e220ca0998725a0dbda0333b0f106ac","requires":">=25.09.2-edge","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-amazon","provider":"nextflow-io"}]}
+Apr-01 08:59:51.328 [Actor Thread 5] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-amazon version: 3.4.4
+Apr-01 08:59:51.485 [Actor Thread 5] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-amazon@3.4.4' resolved
+Apr-01 08:59:51.486 [Actor Thread 5] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-amazon@3.4.4'
+Apr-01 08:59:54.881 [Actor Thread 5] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-amazon@3.4.4
+Apr-01 08:59:55.461 [Actor Thread 5] DEBUG nextflow.file.FileHelper - > Added 'S3FileSystemProvider' to list of installed providers [s3]
+Apr-01 08:59:55.461 [Actor Thread 5] DEBUG nextflow.file.FileHelper - Started plugin 'nf-amazon' required to handle file: s3://ngi-igenomes/igenomes//Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa
+Apr-01 08:59:55.629 [Actor Thread 5] DEBUG nextflow.file.FileHelper - Creating a file system instance for provider: S3FileSystemProvider; config=[:]
+Apr-01 08:59:55.897 [Actor Thread 5] DEBUG nextflow.cloud.aws.config.AwsConfig - AWS S3 config properties: {max_error_retry=5}
+Apr-01 08:59:58.475 [Actor Thread 5] DEBUG nextflow.cloud.aws.AwsClientFactory - No AWS credentials available - falling back to anonymous access
+Apr-01 08:59:59.705 [Actor Thread 5] DEBUG nextflow.cloud.aws.nio.S3Client - Unable to fetch caller account - (Service: S3, Status Code: 307, Request ID: PMG27J3NRTFEB7N9, Extended Request ID: D1y40sIQbk98Q+Y5NZnyA/fdSw+onxzymP9TQsQTxl58kE3qXCbU9kV3ncGi12iCI5tit+gNk2Y=) (SDK Attempt Count: 1) 
+Apr-01 09:00:00.678 [Actor Thread 7] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img
+Apr-01 09:00:00.679 [Actor Thread 10] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img
+Apr-01 09:00:00.711 [Actor Thread 12] INFO  nextflow.processor.TaskProcessor - [bc/661f5a] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R1)
+Apr-01 09:00:00.726 [Actor Thread 9] INFO  nextflow.processor.TaskProcessor - [10/932148] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R1)
+Apr-01 09:00:00.991 [Actor Thread 9] INFO  nextflow.processor.TaskProcessor - [d6/494c4c] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R2)
+Apr-01 09:00:00.994 [Actor Thread 14] INFO  nextflow.processor.TaskProcessor - [5a/1b9de3] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R2)
+Apr-01 09:00:01.141 [Actor Thread 16] INFO  nextflow.processor.TaskProcessor - [ff/b1513b] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3)
+Apr-01 09:00:01.149 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [06/9d3350] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3)
+Apr-01 09:00:01.372 [Actor Thread 5] INFO  nextflow.processor.TaskProcessor - [f2/c8e7fb] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4)
+Apr-01 09:00:01.375 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [b4/5d7fe7] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4)
+Apr-01 09:00:01.777 [FileTransfer-1] DEBUG nextflow.file.FilePorter - Local cache found for foreign file s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa at /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/stage-707503a7-24f7-4136-a327-c42dde6d2f04/ec/c22fedf5ab3b6f16172b815a82f1e7/genome.fa
+Apr-01 09:00:01.779 [Actor Thread 20] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/samtools:1.16.1--h6899075_1; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.16.1--h6899075_1.img
+Apr-01 09:00:01.891 [Actor Thread 20] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/samtools:1.13--h8c37831_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.13--h8c37831_0.img
+Apr-01 09:00:01.913 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [7a/d69138] Cached process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Apr-01 09:00:01.999 [Actor Thread 4] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.022 [Actor Thread 6] INFO  nextflow.processor.TaskProcessor - [9b/14a27f] Cached process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Apr-01 09:00:02.026 [Actor Thread 6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.031 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [ba/2fd924] Cached process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Apr-01 09:00:02.033 [Actor Thread 2] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.234 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [ab/b6d2df] Cached process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa)
+Apr-01 09:00:02.253 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [2c/a58ebc] Cached process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Apr-01 09:00:02.256 [Actor Thread 21] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.368 [Actor Thread 20] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img
+Apr-01 09:00:02.531 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [21/fc6237] Cached process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX (genome.fa)
+Apr-01 09:00:02.571 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [9b/2af2f8] Cached process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4)
+Apr-01 09:00:02.571 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [2c/675a0d] Cached process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2)
+Apr-01 09:00:02.581 [Actor Thread 21] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img
+Apr-01 09:00:02.585 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [af/777be2] Cached process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3)
+Apr-01 09:00:02.590 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [91/49ae4d] Cached process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1)
+Apr-01 09:00:02.603 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [3f/ceea2e] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3)
+Apr-01 09:00:02.604 [Actor Thread 18] INFO  nextflow.processor.TaskProcessor - [b6/dc697d] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2)
+Apr-01 09:00:02.606 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [c3/4cfe69] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R4)
+Apr-01 09:00:02.621 [Actor Thread 16] INFO  nextflow.processor.TaskProcessor - [d3/ad0fe1] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1)
+Apr-01 09:00:02.633 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [e7/1993bd] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R3)
+Apr-01 09:00:02.636 [Actor Thread 11] INFO  nextflow.processor.TaskProcessor - [33/6a6c63] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R4)
+Apr-01 09:00:02.636 [Actor Thread 20] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.639 [Actor Thread 11] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.649 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [7b/f02dce] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R1)
+Apr-01 09:00:02.650 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [52/d118d2] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R2)
+Apr-01 09:00:02.651 [Actor Thread 4] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.653 [Actor Thread 3] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.670 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [84/e2ab0b] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R1)
+Apr-01 09:00:02.673 [Actor Thread 2] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.673 [Actor Thread 2] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Apr-01 09:00:02.680 [Actor Thread 18] INFO  nextflow.processor.TaskProcessor - [1c/f5a3e3] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R4)
+Apr-01 09:00:02.682 [Actor Thread 6] INFO  nextflow.processor.TaskProcessor - [3c/b75ae9] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R3)
+Apr-01 09:00:02.682 [Actor Thread 4] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img
+Apr-01 09:00:02.690 [Actor Thread 6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.690 [Actor Thread 6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Apr-01 09:00:02.700 [Actor Thread 18] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.701 [Actor Thread 18] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Apr-01 09:00:02.715 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [ff/126cdc] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R2)
+Apr-01 09:00:02.715 [Actor Thread 5] INFO  nextflow.processor.TaskProcessor - [2b/0d33c8] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT (SGNex_A549_R1)
+Apr-01 09:00:02.718 [Actor Thread 9] INFO  nextflow.processor.TaskProcessor - [83/c36cc3] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV (SGNex_A549_R1)
+Apr-01 09:00:02.722 [Actor Thread 8] INFO  nextflow.processor.TaskProcessor - [c8/7b0d84] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT (SGNex_A549_R3)
+Apr-01 09:00:02.726 [Actor Thread 3] INFO  nextflow.processor.TaskProcessor - [25/4dab19] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS (SGNex_A549_R1)
+Apr-01 09:00:02.731 [Actor Thread 10] INFO  nextflow.processor.TaskProcessor - [87/139fbd] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS (SGNex_A549_R4)
+Apr-01 09:00:02.731 [Actor Thread 19] INFO  nextflow.processor.TaskProcessor - [db/d9eff7] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED (1)
+Apr-01 09:00:02.735 [Actor Thread 14] INFO  nextflow.processor.TaskProcessor - [48/e7afda] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS (SGNex_A549_R3)
+Apr-01 09:00:02.735 [Actor Thread 4] INFO  nextflow.processor.TaskProcessor - [4b/46af1f] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED (2)
+Apr-01 09:00:02.737 [Actor Thread 16] INFO  nextflow.processor.TaskProcessor - [0b/2f385c] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV (SGNex_A549_R4)
+Apr-01 09:00:02.737 [Actor Thread 1] INFO  nextflow.processor.TaskProcessor - [f3/7cbbca] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV (SGNex_A549_R3)
+Apr-01 09:00:02.745 [Actor Thread 17] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Apr-01 09:00:02.746 [Actor Thread 17] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Apr-01 09:00:02.748 [Actor Thread 18] INFO  nextflow.processor.TaskProcessor - [1b/abb282] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT (SGNex_A549_R4)
+Apr-01 09:00:02.750 [Actor Thread 1] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/ucsc-bedgraphtobigwig:377--h446ed27_1; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-ucsc-bedgraphtobigwig-377--h446ed27_1.img
+Apr-01 09:00:02.759 [Actor Thread 21] INFO  nextflow.processor.TaskProcessor - [d4/100980] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED (3)
+Apr-01 09:00:02.764 [Actor Thread 27] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/ucsc-bedtobigbed:377--h446ed27_1; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-ucsc-bedtobigbed-377--h446ed27_1.img
+Apr-01 09:00:02.780 [Actor Thread 16] INFO  nextflow.processor.TaskProcessor - [2e/f589cd] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG (SGNex_A549_R1)
+Apr-01 09:00:02.782 [Actor Thread 22] INFO  nextflow.processor.TaskProcessor - [ce/4f20eb] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG (SGNex_A549_R3)
+Apr-01 09:00:02.785 [Actor Thread 9] INFO  nextflow.processor.TaskProcessor - [4d/ce4fd8] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG (SGNex_A549_R4)
+Apr-01 09:00:02.788 [Actor Thread 12] INFO  nextflow.processor.TaskProcessor - [32/23aa16] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED (SGNex_A549_R4)
+Apr-01 09:00:02.802 [Actor Thread 30] INFO  nextflow.processor.TaskProcessor - [a3/80a76d] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED (4)
+Apr-01 09:00:02.803 [Actor Thread 17] INFO  nextflow.processor.TaskProcessor - [40/0ddc16] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED (SGNex_A549_R3)
+Apr-01 09:00:02.806 [Actor Thread 28] INFO  nextflow.processor.TaskProcessor - [82/2d7629] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED (SGNex_A549_R1)
+Apr-01 09:00:02.819 [Actor Thread 31] INFO  nextflow.processor.TaskProcessor - [c6/9fe5ba] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV (SGNex_A549_R2)
+Apr-01 09:00:02.826 [Actor Thread 33] INFO  nextflow.processor.TaskProcessor - [78/dfb202] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT (SGNex_A549_R2)
+Apr-01 09:00:02.829 [Actor Thread 25] INFO  nextflow.processor.TaskProcessor - [03/b5db95] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS (SGNex_A549_R2)
+Apr-01 09:00:02.832 [Actor Thread 10] INFO  nextflow.processor.TaskProcessor - [96/cc753d] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED (SGNex_A549_R2)
+Apr-01 09:00:02.859 [Actor Thread 30] INFO  nextflow.processor.TaskProcessor - [10/7e0058] Cached process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG (SGNex_A549_R2)
+Apr-01 09:00:03.245 [Actor Thread 20] INFO  nextflow.processor.TaskProcessor - [58/b6a04b] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS (SGNex_A549_R1)
+Apr-01 09:00:03.365 [Actor Thread 15] INFO  nextflow.processor.TaskProcessor - [8b/eb1978] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS (SGNex_A549_R4)
+Apr-01 09:00:03.369 [Actor Thread 13] INFO  nextflow.processor.TaskProcessor - [56/fc42de] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS (SGNex_A549_R3)
+Apr-01 09:00:03.451 [FileTransfer-2] DEBUG nextflow.file.FilePorter - Local cache found for foreign file s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Annotation/Genes/genes.gtf at /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/stage-707503a7-24f7-4136-a327-c42dde6d2f04/b2/6a7baefdc4330dc1a6446f8df5862c/genes.gtf
+Apr-01 09:00:03.453 [Actor Thread 8] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/bioconductor-bambu:3.0.8--r42hc247a5b_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bioconductor-bambu-3.0.8--r42hc247a5b_0.img
+Apr-01 09:00:03.576 [Actor Thread 22] INFO  nextflow.processor.TaskProcessor - [b7/434518] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS (SGNex_A549_R2)
+Apr-01 09:00:03.677 [Actor Thread 2] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/bin/run_bambu.r
+Apr-01 09:00:03.707 [Actor Thread 2] INFO  nextflow.processor.TaskProcessor - [cf/fc83ea] Cached process > NFCORE_NANOSEQ:NANOSEQ:BAMBU (1)
+Apr-01 09:00:03.715 [Actor Thread 11] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 7; slices: 1; internal sort time: 0.004 s; external sort time: 0.001 s; total time: 0.005 s
+Apr-01 09:00:03.716 [Actor Thread 11] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Apr-01 09:00:03.717 [Actor Thread 11] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/29301f0b63bb29e81c381092c0e51047
+Apr-01 09:00:03.802 [Actor Thread 11] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/29301f0b63bb29e81c381092c0e51047
+Apr-01 09:00:03.820 [Actor Thread 11] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-6554637883621418896
+Apr-01 09:00:03.908 [Actor Thread 11] WARN  nextflow.container.SingularityCache - Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+Apr-01 09:00:03.910 [Actor Thread 11] INFO  nextflow.container.SingularityCache - Pulling Singularity image https://depot.galaxyproject.org/singularity/multiqc:1.13--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-multiqc-1.13--pyhdfd78af_0.img]
+Apr-01 09:00:09.001 [Actor Thread 11] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=https://depot.galaxyproject.org/singularity/multiqc:1.13--pyhdfd78af_0 path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-multiqc-1.13--pyhdfd78af_0.img
+Apr-01 09:00:09.115 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Apr-01 09:00:09.118 [Task submitter] INFO  nextflow.Session - [1b/37a6e7] Submitted process > NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS (1)
+Apr-01 09:00:10.071 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 61; name: NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS (1); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/1b/37a6e735f9411ba85e1813a9793432]
+Apr-01 09:00:10.072 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Apr-01 09:00:10.091 [Actor Thread 5] INFO  nextflow.container.SingularityCache - Pulling Singularity image https://depot.galaxyproject.org/singularity/multiqc:1.11--pyhdfd78af_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-multiqc-1.11--pyhdfd78af_0.img]
+Apr-01 09:00:15.197 [Actor Thread 5] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=https://depot.galaxyproject.org/singularity/multiqc:1.11--pyhdfd78af_0 path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-multiqc-1.11--pyhdfd78af_0.img
+Apr-01 09:00:15.206 [Actor Thread 2] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/assets/multiqc_config.yml
+Apr-01 09:00:15.242 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Apr-01 09:00:15.243 [Task submitter] INFO  nextflow.Session - [7c/e9839d] Submitted process > NFCORE_NANOSEQ:NANOSEQ:MULTIQC (1)
+Apr-01 09:00:29.646 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 62; name: NFCORE_NANOSEQ:NANOSEQ:MULTIQC (1); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7c/e9839df9fbf895408d02884b8ad97f]
+Apr-01 09:00:29.660 [main] DEBUG nextflow.Session - Session await > all processes finished
+Apr-01 09:00:29.746 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Apr-01 09:00:29.746 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Apr-01 09:00:29.749 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Apr-01 09:00:29.750 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Apr-01 09:00:29.752 [main] INFO  nextflow.Nextflow - -[0;35m[nf-core/nanoseq][0;32m Pipeline completed successfully[0m-
+Apr-01 09:00:29.757 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=2; failedCount=0; ignoredCount=0; cachedCount=60; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=27.9s; failedDuration=0ms; cachedDuration=11h 12m 37s;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=2; peakMemory=8 GB; ]
+Apr-01 09:00:29.832 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Apr-01 09:00:30.431 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Apr-01 09:00:30.522 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Apr-01 09:00:30.535 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Apr-01 09:00:30.566 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-amazon@3.4.4'
+Apr-01 09:00:30.566 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-amazon
+Apr-01 09:00:30.568 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Apr-01 09:00:30.569 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

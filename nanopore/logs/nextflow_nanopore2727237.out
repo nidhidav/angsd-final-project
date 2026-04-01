@@ -1,0 +1,197 @@
+
+ N E X T F L O W   ~  version 25.10.4
+
+Launching `https://github.com/nf-core/nanoseq` [fabulous_goldstine] DSL2 - revision: 6e563e5436 [master]
+
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+  nf-core/nanoseq v3.1.0-g6e563e5
+------------------------------------------------------
+Core Nextflow options
+  revision            : master
+  runName             : fabulous_goldstine
+  containerEngine     : singularity
+  launchDir           : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore
+  workDir             : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work
+  projectDir          : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq
+  userName            : nsd4002
+  profile             : singularity
+  configFiles         : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+
+Input/output options
+  input               : samplesheet.csv
+  protocol            : directRNA
+  outdir              : ./results
+
+Demultiplexing options
+  skip_demultiplexing : true
+
+RNA fusion analysis options
+  jaffal_ref_dir      : null
+  skip_fusion_analysis: true
+
+Reference genome options
+  igenomes_base       : s3://ngi-igenomes/igenomes/
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+------------------------------------------------------
+WARN: The `echo` directive has been deprecated - use `debug` instead
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 7 more processes waiting for tasks…
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK | 0 of 1
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[11/c4e694] NFC…ET_CHECK (samplesheet.csv) | 0 of 1
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[11/c4e694] NFC…ET_CHECK (samplesheet.csv) | 0 of 1
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+ERROR ~ No such file or directory: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/hg39
+
+ -- Check script '/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/input_check.nf' at line: 41 or see '.nextflow.log' file for more details
+
+executor >  local (1)
+[11/c4e694] NFC…ET_CHECK (samplesheet.csv) | 1 of 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+-[nf-core/nanoseq] Pipeline completed with errors-
+ERROR ~ No such file or directory: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/hg39
+
+ -- Check script '/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/input_check.nf' at line: 41 or see '.nextflow.log' file for more details
+WARN: Failed to render execution report -- see the log file for details
+WARN: Failed to render execution timeline -- see the log file for details
+

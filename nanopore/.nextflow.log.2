@@ -1,0 +1,974 @@
+Mar-31 18:26:49.075 [main] DEBUG nextflow.cli.Launcher - $> nextflow run nf-core/nanoseq --input samplesheet.csv --protocol directRNA --skip_demultiplexing --skip_fusion_analysis -profile singularity -c lowmem_fastqc.config -resume
+Mar-31 18:26:49.227 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.10.4
+Mar-31 18:26:49.260 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/fs01/nsd4002/.nextflow/plugins; core-plugins: nf-amazon@3.4.4,nf-azure@1.20.2,nf-cloudcache@0.5.0,nf-codecommit@0.5.0,nf-console@1.3.0,nf-google@1.23.5,nf-k8s@1.2.2,nf-tower@1.17.5,nf-wave@1.16.1
+Mar-31 18:26:49.296 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Mar-31 18:26:49.298 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Mar-31 18:26:49.303 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Mar-31 18:26:49.327 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Mar-31 18:26:49.523 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Mar-31 18:26:49.545 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /home/fs01/nsd4002/.nextflow/scm
+Mar-31 18:26:50.474 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/.git/config; branch: null; remote: origin; url: https://github.com/nf-core/nanoseq.git
+Mar-31 18:26:50.514 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Mar-31 18:26:50.527 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/.git/config; branch: null; remote: origin; url: https://github.com/nf-core/nanoseq.git
+Mar-31 18:26:51.044 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+Mar-31 18:26:51.048 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config
+Mar-31 18:26:51.050 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config
+Mar-31 18:26:51.051 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config
+Mar-31 18:26:51.070 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Mar-31 18:26:52.383 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Mar-31 18:26:52.416 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, denbi_qbic, alice, mjolnir_globe, uppmax, giga, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, vai, czbiohub_aws, jax, roslin, iris, tes, scw, unc_longleaf, tigem, tubingen_apg, apollo, ipop_up, vsc_calcua, pdc_kth, test_nodx_vc, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, mahuika, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, pawsey_nimbus, rki, ucl_myriad, utd_ganymede, test_nodx_rnamod, charliecloud, fred_hutch, seattlechildrens, icr_davros, ceres, munin, arm, rosalind, hasta, cfc, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, biohpc_gen, shifter, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, wustl_htcf, arcc, ceci_dragon2, imperial, maestro, software_license, cannon, genotoul, nci_gadi, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, kaust, alliance_canada, mpcdf, leicester, vsc_ugent, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, computerome, ucd_sonic, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, einstein, ethz_euler, m3c, test_full, imb, ucl_cscluster, tuos_stanage, test_nodx_noaln, test_nodx_stringtie, azurebatch, seadragon, crukmi, csiro_petrichor, qmul_apocrita, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, hki_genie, debug, genouest, cbe, unsw_katana, utd_juno, phoenix, gitpod, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, aws_tower, fsu_draco]
+Mar-31 18:26:52.473 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Mar-31 18:26:52.473 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Mar-31 18:26:52.478 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/fs01/nsd4002/.nextflow/secrets/store.json
+Mar-31 18:26:52.481 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@165aa43a] - activable => nextflow.secret.LocalSecretsProvider@165aa43a
+Mar-31 18:26:52.482 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Mar-31 18:26:52.483 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/nf-core/nanoseq` [big_thompson] DSL2 - revision: 6e563e5436 [master]
+Mar-31 18:26:52.542 [main] DEBUG nextflow.Session - Session UUID: 707503a7-24f7-4136-a327-c42dde6d2f04
+Mar-31 18:26:52.542 [main] DEBUG nextflow.Session - Run name: big_thompson
+Mar-31 18:26:52.543 [main] DEBUG nextflow.Session - Executor pool size: 8
+Mar-31 18:26:52.552 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Mar-31 18:26:52.557 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 18:26:52.578 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.10.4 build 11173
+  Created: 10-02-2026 15:17 UTC (10:17 EDT)
+  System: Linux 4.18.0-425.19.2.el8_7.x86_64
+  Runtime: Groovy 4.0.28 on OpenJDK 64-Bit Server VM 17.0.18-internal+0-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 316920@c0010 [192.168.19.10]
+  CPUs: 8 - Mem: 32 GB (31.6 GB) - Swap: 0 (0)
+Mar-31 18:26:52.601 [main] DEBUG nextflow.Session - Work-dir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work [lustre]
+Mar-31 18:26:52.630 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Mar-31 18:26:52.641 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Mar-31 18:26:52.644 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Mar-31 18:26:52.724 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Mar-31 18:26:52.735 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 9; maxThreads: 1000
+Mar-31 18:26:52.838 [main] DEBUG nextflow.Session - Session start
+Mar-31 18:26:52.845 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: ./results/pipeline_info/execution_trace_2026-03-31_18-26-51.txt
+Mar-31 18:26:52.851 [main] DEBUG nextflow.Session - Using default localLib path: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib
+Mar-31 18:26:52.855 [main] DEBUG nextflow.Session - Adding to the classpath library: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib
+Mar-31 18:26:52.856 [main] DEBUG nextflow.Session - Adding to the classpath library: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/lib/nfcore_external_java_deps.jar
+Mar-31 18:26:53.758 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Mar-31 18:26:53.806 [main] INFO  nextflow.Nextflow - 
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/nanoseq v3.1.0-g6e563e5[0m
+-[2m----------------------------------------------------[0m-
+[1mCore Nextflow options[0m
+  [0;34mrevision            : [0;32mmaster[0m
+  [0;34mrunName             : [0;32mbig_thompson[0m
+  [0;34mcontainerEngine     : [0;32msingularity[0m
+  [0;34mlaunchDir           : [0;32m/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore[0m
+  [0;34mworkDir             : [0;32m/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work[0m
+  [0;34mprojectDir          : [0;32m/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq[0m
+  [0;34muserName            : [0;32mnsd4002[0m
+  [0;34mprofile             : [0;32msingularity[0m
+  [0;34mconfigFiles         : [0;32m/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config, /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config[0m
+
+[1mInput/output options[0m
+  [0;34minput               : [0;32msamplesheet.csv[0m
+  [0;34mprotocol            : [0;32mdirectRNA[0m
+  [0;34moutdir              : [0;32m./results[0m
+
+[1mDemultiplexing options[0m
+  [0;34mskip_demultiplexing : [0;32mtrue[0m
+
+[1mRNA fusion analysis options[0m
+  [0;34mjaffal_ref_dir      : [0;32mnull[0m
+  [0;34mskip_fusion_analysis: [0;32mtrue[0m
+
+[1mReference genome options[0m
+  [0;34migenomes_base       : [0;32ms3://ngi-igenomes/igenomes/[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+-[2m----------------------------------------------------[0m-
+Mar-31 18:26:58.170 [main] WARN  nextflow.script.dsl.ProcessBuilder - The `echo` directive has been deprecated - use `debug` instead
+Mar-31 18:26:58.485 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Mar-31 18:26:58.489 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMPLESHEET_CHECK` matches process NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Mar-31 18:26:58.496 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.496 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.512 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Mar-31 18:26:58.522 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=8; memory=32 GB; capacity=1; pollInterval=100ms; dumpInterval=5m
+Mar-31 18:26:58.526 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Mar-31 18:26:58.562 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.685 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Mar-31 18:26:58.686 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NANOPLOT` matches process NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Mar-31 18:26:58.690 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.690 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.692 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.701 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Mar-31 18:26:58.703 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:FASTQC` matches process NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Mar-31 18:26:58.711 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.712 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.713 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.762 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Mar-31 18:26:58.764 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GET_CHROM_SIZES` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Mar-31 18:26:58.768 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.768 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.769 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.780 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Mar-31 18:26:58.781 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:GTF2BED` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Mar-31 18:26:58.785 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.785 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.786 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.826 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Mar-31 18:26:58.827 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_FAIDX` matches process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Mar-31 18:26:58.830 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.830 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.831 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.849 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_high` matches labels `process_high` for process with name NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Mar-31 18:26:58.850 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MINIMAP2_INDEX` matches process NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Mar-31 18:26:58.854 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.854 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.855 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.869 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Mar-31 18:26:58.870 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MINIMAP2_ALIGN` matches process NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Mar-31 18:26:58.873 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.873 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.875 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.888 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Mar-31 18:26:58.889 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_VIEW_BAM` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Mar-31 18:26:58.892 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.892 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.893 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.899 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Mar-31 18:26:58.901 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_SORT` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Mar-31 18:26:58.906 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.906 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.907 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.913 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_low` matches labels `process_low` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Mar-31 18:26:58.914 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_INDEX` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Mar-31 18:26:58.918 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.918 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.919 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.941 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Mar-31 18:26:58.943 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_STATS` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Mar-31 18:26:58.946 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.947 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.948 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.954 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Mar-31 18:26:58.956 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_FLAGSTAT` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Mar-31 18:26:58.959 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.959 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.960 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT': maxForks=1; fair=false; array=0
+Mar-31 18:26:58.966 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Mar-31 18:26:58.967 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:SAMTOOLS_IDXSTATS` matches process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Mar-31 18:26:58.971 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:58.971 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:58.972 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.002 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Mar-31 18:26:59.004 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BEDTOOLS_GENOMECOV` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Mar-31 18:26:59.007 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.008 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.009 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.015 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Mar-31 18:26:59.019 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UCSC_BEDGRAPHTOBIGWIG` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Mar-31 18:26:59.023 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.024 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.025 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.048 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Mar-31 18:26:59.050 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BEDTOOLS_BAMBED` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Mar-31 18:26:59.053 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.054 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.055 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.062 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Mar-31 18:26:59.064 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:UCSC_BED12TOBIGBED` matches process NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Mar-31 18:26:59.068 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.068 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.069 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.133 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Mar-31 18:26:59.134 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:BAMBU` matches process NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Mar-31 18:26:59.138 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.138 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.139 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:BAMBU': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.152 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DESEQ2
+Mar-31 18:26:59.154 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:DESEQ2` matches process NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DESEQ2
+Mar-31 18:26:59.157 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.158 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.159 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DESEQ2': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.164 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DEXSEQ
+Mar-31 18:26:59.165 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:DEXSEQ` matches process NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DEXSEQ
+Mar-31 18:26:59.168 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.168 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.169 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DEXSEQ': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.189 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN
+Mar-31 18:26:59.190 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:NANOPOLISH_INDEX_EVENTALIGN` matches process NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN
+Mar-31 18:26:59.193 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.194 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.195 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.202 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DATAPREP
+Mar-31 18:26:59.203 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:XPORE_DATAPREP` matches process NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DATAPREP
+Mar-31 18:26:59.206 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.207 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.208 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DATAPREP': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.217 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DIFFMOD
+Mar-31 18:26:59.218 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:XPORE_DIFFMOD` matches process NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DIFFMOD
+Mar-31 18:26:59.220 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.220 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.221 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DIFFMOD': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.228 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_DATAPREP
+Mar-31 18:26:59.229 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:M6ANET_DATAPREP` matches process NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_DATAPREP
+Mar-31 18:26:59.232 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.232 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.234 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_DATAPREP': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.240 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_INFERENCE
+Mar-31 18:26:59.241 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:M6ANET_INFERENCE` matches process NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_INFERENCE
+Mar-31 18:26:59.244 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.244 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.245 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_INFERENCE': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.276 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Mar-31 18:26:59.277 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:CUSTOM_DUMPSOFTWAREVERSIONS` matches process NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Mar-31 18:26:59.280 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.280 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.281 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.311 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Mar-31 18:26:59.312 [main] DEBUG n.script.dsl.ProcessConfigBuilder - Config settings `withName:MULTIQC` matches process NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Mar-31 18:26:59.315 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Mar-31 18:26:59.315 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Mar-31 18:26:59.316 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'NFCORE_NANOSEQ:NANOSEQ:MULTIQC': maxForks=1; fair=false; array=0
+Mar-31 18:26:59.325 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: SNIFFLES_TABIX_VCF, BAMBU, NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT, SAMTOOLS_SORT_INDEX, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX, TABIX_BGZIP, NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DIFFMOD, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV, NANOPOLISH_INDEX_EVENTALIGN, XPORE_DIFFMOD, M6ANET_DATAPREP, DEXSEQ, SNIFFLES, GET_JAFFAL_REF, UNTAR, SAMTOOLS_STATS, NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC, NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES, SNIFFLES_SORT_VCF, NFCORE_NANOSEQ:NANOSEQ:MULTIQC, DESEQ2, UCSC_BED12TOBIGBED, GRAPHMAP2_ALIGN, BEDTOOLS_GENOMECOV, PEPPER_MARGIN_DEEPVARIANT, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG, NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN, CUTESV, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX, NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED, NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DEXSEQ, DEEPVARIANT_TABIX_GVCF, DEEPVARIANT, CUTESV_TABIX_VCF, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED, NANOPLOT, MINIMAP2_INDEX, SAMTOOLS_INDEX, DEEPVARIANT_TABIX_VCF, MEDAKA_BGZIP_VCF, FASTQC, TABIX_TABIX, NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DESEQ2, NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DATAPREP, GRAPHMAP2_INDEX, UCSC_BEDGRAPHTOBIGWIG, NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED, MULTIQC, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT, GTF2BED, NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS, SAMTOOLS_SORT, STRINGTIE_MERGE, BEDTOOLS_BAMBED, SUBREAD_FEATURECOUNTS, GET_CHROM_SIZES, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS, M6ANET_INFERENCE, JAFFAL, NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_DATAPREP, NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_INFERENCE, SAMTOOLS_FAIDX, NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN, CUTESV_SORT_VCF, NFCORE_NANOSEQ:NANOSEQ:BAMBU, QCAT, SAMTOOLS_FLAGSTAT, SAMPLESHEET_CHECK, XPORE_DATAPREP, SNIFFLES_BGZIP_VCF, STRINGTIE2, CUTESV_BGZIP_VCF, BCFTOOLS_SORT, NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS, SAMTOOLS_VIEW_BAM, MEDAKA_TABIX_VCF, GET_TEST_DATA, NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT, GET_NANOLYSE_FASTA, NANOLYSE, MEDAKA_VARIANT, BAM_RENAME, SAMTOOLS_IDXSTATS, CUSTOM_DUMPSOFTWAREVERSIONS, MINIMAP2_ALIGN
+Mar-31 18:26:59.346 [main] DEBUG nextflow.Session - Igniting dataflow network (46)
+Mar-31 18:26:59.347 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK
+Mar-31 18:26:59.348 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT
+Mar-31 18:26:59.348 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC
+Mar-31 18:26:59.348 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES
+Mar-31 18:26:59.348 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GTF2BED
+Mar-31 18:26:59.348 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX
+Mar-31 18:26:59.349 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX
+Mar-31 18:26:59.349 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN
+Mar-31 18:26:59.350 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM
+Mar-31 18:26:59.350 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT
+Mar-31 18:26:59.351 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX
+Mar-31 18:26:59.351 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS
+Mar-31 18:26:59.351 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT
+Mar-31 18:26:59.351 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS
+Mar-31 18:26:59.351 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:BEDTOOLS_GENOMECOV
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGWIG:UCSC_BEDGRAPHTOBIGWIG
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:BEDTOOLS_BAMBED
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BEDTOOLS_UCSC_BIGBED:UCSC_BED12TOBIGBED
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:BAMBU
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DESEQ2
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:DIFFERENTIAL_DESEQ2_DEXSEQ:DEXSEQ
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN
+Mar-31 18:26:59.352 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DATAPREP
+Mar-31 18:26:59.353 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:XPORE_DIFFMOD
+Mar-31 18:26:59.353 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_DATAPREP
+Mar-31 18:26:59.353 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:M6ANET_INFERENCE
+Mar-31 18:26:59.353 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:CUSTOM_DUMPSOFTWAREVERSIONS
+Mar-31 18:26:59.353 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_NANOSEQ:NANOSEQ:MULTIQC
+Mar-31 18:26:59.355 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_bc87ae5ad864b5ca: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/ucsc_bedgraphtobigwig.nf
+  Script_392e714dbe8a1df6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/fastqc/main.nf
+  Script_9147fc2e9bf0c6a5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/xpore_diffmod.nf
+  Script_baaa2e5a3f9c0763: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/align_minimap2.nf
+  Script_0c1ca5ef7dc6c642: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bam_rename.nf
+  Script_505ec9861459c120: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/tabix/bgzip/main.nf
+  Script_fc41373a5d7d5bfa: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bambu.nf
+  Script_a68d5feb9279c11c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/m6anet_dataprep.nf
+  Script_c701dffdd78c77be: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_chrom_sizes.nf
+  Script_56314d2c57757f2a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/nanopolish_index_eventalign.nf
+  Script_0d565de2ba87d6c8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/jaffal.nf
+  Script_fc3d4f6b4e02cfe9: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/minimap2_index.nf
+  Script_9f5759e89bdbf53f: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/minimap2_align.nf
+  Script_5f3a0549c5575017: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/qcfastq_nanoplot_fastqc.nf
+  Script_08e8120406c42c87: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/stats/main.nf
+  Script_ece15101865d8f4a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/workflows/nanoseq.nf
+  Script_cb211c549341a328: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/idxstats/main.nf
+  Script_e332896fb6593c29: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/stringtie2.nf
+  Script_d499d47010ed84a6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/dexseq.nf
+  Script_1acc6c07bdc27d33: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/medaka_variant.nf
+  Script_3ed7cdfd5cf5f414: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_nanolyse_fasta.nf
+  Script_9a38ee04b01174ab: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_test_data.nf
+  Script_68530a6b378fbdd4: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/bcftools/sort/main.nf
+  Script_5a936eec0a0d6fae: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/get_jaffal_ref.nf
+  Script_92c226a4b8189b23: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/ucsc_bed12tobigbed.nf
+  Script_abf9087b1c4fde5e: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/cutesv.nf
+  Script_aa204f00e460a490: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/deepvariant.nf
+  Script_4af3f2569d318659: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/gtf2bed.nf
+  Script_1aa52c5cc59dfaa8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/multiqc.nf
+  Script_a063e9fdaa49ec58: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/nf-core/bam_stats_samtools.nf
+  Script_3e5bd3bd630cb772: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/nanolyse/main.nf
+  Script_813f8bd24f68044c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/flagstat/main.nf
+  Script_622d4b2a91e75ea6: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/index/main.nf
+  Script_c45bc812e1d5f5cb: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/sort/main.nf
+  Script_a552269934e8d8de: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/samtools/faidx/main.nf
+  Script_71a3b5208ae2d2c1: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/xpore_dataprep.nf
+  Script_756fb404e3a86813: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bedtools_ucsc_bigwig.nf
+  Script_dd40e7ee19caedbd: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/tabix/tabix/main.nf
+  Script_a2889bb270434f37: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/short_variant_calling.nf
+  Script_cdf3da412293fa45: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/untar/main.nf
+  Script_96579e44a6e66cf3: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/main.nf
+  Script_bfc43472a62a96bf: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samplesheet_check.nf
+  Script_2ebc0fec72e677cc: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/graphmap2_align.nf
+  Script_400f660dc919fb65: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/align_graphmap2.nf
+  Script_5b3c40854b745bc1: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/quantify_stringtie_featurecounts.nf
+  Script_73d7fefc55c924d3: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/input_check.nf
+  Script_aa73f213cf4c1a39: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/rna_modifications_xpore_m6anet.nf
+  Script_1410347fabfe4819: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samtools_sort_index.nf
+  Script_09e1dc2cabbac8a7: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/prepare_genome.nf
+  Script_51f1a671ca2d31cc: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bam_sort_index_samtools.nf
+  Script_57e2107c0843bbed: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/deseq2.nf
+  Script_0fe890aec39cf994: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/samtools_view_bam.nf
+  Script_470d462c1256120a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/qcat.nf
+  Script_b2317a11268bd508: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/m6anet_inference.nf
+  Script_ac86f64dd61924c5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/bedtools_ucsc_bigbed.nf
+  Script_b1fdbee1932eafb4: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/pepper_margin_deepvariant.nf
+  Script_dc576499bdaf05f8: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/custom/dumpsoftwareversions/main.nf
+  Script_ee1ef9ec05ecaeb5: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/graphmap2_index.nf
+  Script_ec08d50709821cef: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bedtools_bamtobed.nf
+  Script_281ca4766407b903: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/rna_fusions_jaffal.nf
+  Script_0a2bd97c11252c13: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/nanoplot/main.nf
+  Script_71b1bd40ad956ee9: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/subread_featurecounts.nf
+  Script_77c74b582a9f373a: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/nf-core/stringtie/merge/main.nf
+  Script_c5b0da1b34408130: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/differential_deseq2_dexseq.nf
+  Script_dd9e93ab6d097c8c: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/subworkflows/local/structural_variant_calling.nf
+  Script_875bce8dda01a9f7: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/bedtools_genomecov.nf
+  Script_3cab1dda38cc3727: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/sniffles.nf
+Mar-31 18:26:59.355 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Mar-31 18:26:59.355 [main] DEBUG nextflow.Session - Session await
+Mar-31 18:26:59.421 [Actor Thread 5] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/python:3.8.3; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-python-3.8.3.img
+Mar-31 18:26:59.454 [Actor Thread 7] DEBUG nextflow.util.HashBuilder - Hash asset file sha-256: /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/bin/check_samplesheet.py
+Mar-31 18:26:59.459 [Actor Thread 2] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 1; slices: 1; internal sort time: 0.001 s; external sort time: 0.018 s; total time: 0.019 s
+Mar-31 18:26:59.461 [Actor Thread 2] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Mar-31 18:26:59.461 [Actor Thread 2] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/0b4850ab4d7b7e68405950ca5943dc05
+Mar-31 18:26:59.472 [Actor Thread 2] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/0b4850ab4d7b7e68405950ca5943dc05
+Mar-31 18:26:59.480 [Actor Thread 2] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-16840978488759851228
+Mar-31 18:26:59.502 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [44/d6d00e] Cached process > NFCORE_NANOSEQ:NANOSEQ:INPUT_CHECK:SAMPLESHEET_CHECK (samplesheet.csv)
+Mar-31 18:26:59.542 [Actor Thread 7] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 18:26:59.928 [Actor Thread 10] DEBUG n.plugin.HttpPluginRepository - Registry request: https://registry.nextflow.io/api/v1/plugins/dependencies?plugins=nf-amazon%403.4.4&nextflowVersion=25.10.4
+- code: 200
+- body: {"plugins":[{"id":"nf-amazon","releases":[{"version":"3.4.4","url":"https://registry.nextflow.io/api/v1/plugins/nf-amazon/3.4.4/download/nf-amazon-3.4.4.zip","date":"2026-02-10T15:21:20.535204Z","sha512sum":"76c37dc3b526e6d06b7fb5c171cd0679da4a5f7c6545eb16fba4ca5e7d812c60f555fb7a71718955a93aa02a22fec73b0e220ca0998725a0dbda0333b0f106ac","requires":">=25.09.2-edge","dependsOn":[],"status":"PUBLISHED"}],"projectUrl":"https://github.com/nextflow-io/nf-amazon","provider":"nextflow-io"}]}
+Mar-31 18:26:59.973 [Actor Thread 10] DEBUG nextflow.plugin.PluginUpdater - Installing plugin nf-amazon version: 3.4.4
+Mar-31 18:26:59.995 [Actor Thread 10] INFO  org.pf4j.AbstractPluginManager - Plugin 'nf-amazon@3.4.4' resolved
+Mar-31 18:26:59.996 [Actor Thread 10] INFO  org.pf4j.AbstractPluginManager - Start plugin 'nf-amazon@3.4.4'
+Mar-31 18:27:00.044 [Actor Thread 10] DEBUG nextflow.plugin.BasePlugin - Plugin started nf-amazon@3.4.4
+Mar-31 18:27:00.065 [Actor Thread 10] DEBUG nextflow.file.FileHelper - > Added 'S3FileSystemProvider' to list of installed providers [s3]
+Mar-31 18:27:00.065 [Actor Thread 10] DEBUG nextflow.file.FileHelper - Started plugin 'nf-amazon' required to handle file: s3://ngi-igenomes/igenomes//Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa
+Mar-31 18:27:00.080 [Actor Thread 10] DEBUG nextflow.file.FileHelper - Creating a file system instance for provider: S3FileSystemProvider; config=[:]
+Mar-31 18:27:00.102 [Actor Thread 10] DEBUG nextflow.cloud.aws.config.AwsConfig - AWS S3 config properties: {max_error_retry=5}
+Mar-31 18:27:02.234 [Actor Thread 10] DEBUG nextflow.cloud.aws.AwsClientFactory - No AWS credentials available - falling back to anonymous access
+Mar-31 18:27:02.839 [Actor Thread 10] DEBUG nextflow.cloud.aws.nio.S3Client - Unable to fetch caller account - (Service: S3, Status Code: 307, Request ID: 264F9MT00425469Z, Extended Request ID: rRrwcBghdy1e5GMdmQiy4FbV76dcBR8kHHZqhWe0PwKLYrHrePniB3EIvyaoKrAx1bOpxEzng6DmG8URR/l+oH4uWS37CjLL) (SDK Attempt Count: 1) 
+Mar-31 18:27:03.427 [Actor Thread 1] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/nanoplot:1.41.0--pyhdfd78af_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-nanoplot-1.41.0--pyhdfd78af_0.img
+Mar-31 18:27:03.429 [Actor Thread 1] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/fastqc:0.11.9--0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-fastqc-0.11.9--0.img
+Mar-31 18:27:03.448 [Actor Thread 12] INFO  nextflow.processor.TaskProcessor - [bc/661f5a] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R1)
+Mar-31 18:27:03.456 [Actor Thread 7] INFO  nextflow.processor.TaskProcessor - [10/932148] Cached process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R1)
+Mar-31 18:27:03.705 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:27:03.707 [Task submitter] INFO  nextflow.Session - [d6/494c4c] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R2)
+Mar-31 18:27:04.252 [FileTransfer-1] DEBUG nextflow.file.FilePorter - Local cache found for foreign file s3://ngi-igenomes/igenomes/Homo_sapiens/NCBI/GRCh38/Sequence/WholeGenomeFasta/genome.fa at /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/stage-707503a7-24f7-4136-a327-c42dde6d2f04/ec/c22fedf5ab3b6f16172b815a82f1e7/genome.fa
+Mar-31 18:27:04.254 [Actor Thread 21] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/samtools:1.16.1--h6899075_1; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.16.1--h6899075_1.img
+Mar-31 18:27:04.357 [Actor Thread 21] DEBUG nextflow.container.SingularityCache - Singularity found local store for image=https://depot.galaxyproject.org/singularity/samtools:1.13--h8c37831_0; path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.13--h8c37831_0.img
+Mar-31 18:28:51.488 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d6/494c4c4ebfb01a39d830a8af60562d]
+Mar-31 18:28:51.489 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=24; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Mar-31 18:28:51.500 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:28:51.502 [Task submitter] INFO  nextflow.Session - [5a/1b9de3] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R2)
+Mar-31 18:31:58.724 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 7; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/5a/1b9de3cc463c0f9f3c123d27e689f5]
+Mar-31 18:32:04.571 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 9 -- tasks to be submitted are shown below
+~> TaskHandler[id: 9; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ff/b1513b7712ef85f613d517fe4777f3]
+~> TaskHandler[id: 11; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/06/9d3350d86945f91d9b29e06f8a9ef5]
+~> TaskHandler[id: 13; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/f2/c8e7fb7a687fb36f1fd7360f479722]
+~> TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+~> TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+~> TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+~> TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+~> TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+~> TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:32:32.968 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/5a/1b9de3cc463c0f9f3c123d27e689f5]
+Mar-31 18:32:32.976 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:32:32.976 [Task submitter] INFO  nextflow.Session - [ff/b1513b] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3)
+Mar-31 18:36:58.738 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 9; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ff/b1513b7712ef85f613d517fe4777f3]
+Mar-31 18:37:05.061 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 8 -- tasks to be submitted are shown below
+~> TaskHandler[id: 11; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/06/9d3350d86945f91d9b29e06f8a9ef5]
+~> TaskHandler[id: 13; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/f2/c8e7fb7a687fb36f1fd7360f479722]
+~> TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+~> TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+~> TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+~> TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+~> TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+~> TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:37:44.337 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ff/b1513b7712ef85f613d517fe4777f3]
+Mar-31 18:37:44.346 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:37:44.346 [Task submitter] INFO  nextflow.Session - [06/9d3350] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3)
+Mar-31 18:41:58.824 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 11; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/06/9d3350d86945f91d9b29e06f8a9ef5]
+Mar-31 18:42:05.404 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 7 -- tasks to be submitted are shown below
+~> TaskHandler[id: 13; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/f2/c8e7fb7a687fb36f1fd7360f479722]
+~> TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+~> TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+~> TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+~> TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+~> TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+~> TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:46:58.874 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 11; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/06/9d3350d86945f91d9b29e06f8a9ef5]
+Mar-31 18:47:05.465 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 7 -- tasks to be submitted are shown below
+~> TaskHandler[id: 13; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/f2/c8e7fb7a687fb36f1fd7360f479722]
+~> TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+~> TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+~> TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+~> TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+~> TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+~> TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:47:54.102 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 11; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/06/9d3350d86945f91d9b29e06f8a9ef5]
+Mar-31 18:47:54.135 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:47:54.135 [Task submitter] INFO  nextflow.Session - [f2/c8e7fb] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4)
+Mar-31 18:49:21.942 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 13; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:FASTQC (SGNex_A549_R4); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/f2/c8e7fb7a687fb36f1fd7360f479722]
+Mar-31 18:49:21.950 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:49:21.951 [Task submitter] INFO  nextflow.Session - [b4/5d7fe7] Submitted process > NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4)
+Mar-31 18:51:58.941 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+Mar-31 18:52:05.978 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 5 -- tasks to be submitted are shown below
+~> TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+~> TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+~> TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+~> TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+~> TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:52:20.354 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 12; name: NFCORE_NANOSEQ:NANOSEQ:QCFASTQ_NANOPLOT_FASTQC:NANOPLOT (SGNex_A549_R4); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b4/5d7fe7d25ca8850a902141d224cf4c]
+Mar-31 18:52:20.362 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:52:20.362 [Task submitter] INFO  nextflow.Session - [7a/d69138] Submitted process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Mar-31 18:52:33.858 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7a/d6913849cfa52dc69e047f4f9b5a0c]
+Mar-31 18:52:33.865 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:52:33.865 [Task submitter] INFO  nextflow.Session - [ba/2fd924] Submitted process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Mar-31 18:52:34.063 [TaskFinalizer-7] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 18:52:47.443 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 10; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ba/2fd92469e714059811011ced54f915]
+Mar-31 18:52:47.451 [TaskFinalizer-8] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 18:52:47.454 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:52:47.454 [Task submitter] INFO  nextflow.Session - [9b/14a27f] Submitted process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Mar-31 18:53:00.889 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/14a27fd4ed582c788f25711ea6f1d0]
+Mar-31 18:53:00.895 [TaskFinalizer-9] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 18:53:00.897 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:53:00.897 [Task submitter] INFO  nextflow.Session - [ab/b6d2df] Submitted process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa)
+Mar-31 18:53:13.118 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:GET_CHROM_SIZES (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ab/b6d2dfd25e37b8b09c50c3d3368dac]
+Mar-31 18:53:13.140 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:53:13.141 [Task submitter] INFO  nextflow.Session - [2c/a58ebc] Submitted process > NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa)
+Mar-31 18:53:13.471 [Actor Thread 10] WARN  nextflow.container.SingularityCache - Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+Mar-31 18:53:13.473 [Actor Thread 10] INFO  nextflow.container.SingularityCache - Pulling Singularity image https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img]
+Mar-31 18:53:14.924 [Actor Thread 10] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img
+Mar-31 18:53:24.969 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 14; name: NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/a58ebca8c5fcdbb52f46eec7e2ec50]
+Mar-31 18:53:24.976 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:PREPARE_GENOME:SAMTOOLS_FAIDX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 18:53:24.979 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:53:24.979 [Task submitter] INFO  nextflow.Session - [21/fc6237] Submitted process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX (genome.fa)
+Mar-31 18:55:26.717 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 15; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_INDEX (genome.fa); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/21/fc6237422d954780a8602c94baff8e]
+Mar-31 18:55:26.761 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 18:55:26.761 [Task submitter] INFO  nextflow.Session - [af/777be2] Submitted process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3)
+Mar-31 18:56:58.955 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 18:57:06.810 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:01:58.978 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:02:06.953 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:06:59.002 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:07:07.097 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:11:59.041 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:12:07.238 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:16:59.131 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:17:07.364 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:21:59.209 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:22:07.483 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:26:59.287 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:27:07.603 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:31:59.383 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:32:07.721 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:36:59.481 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:37:07.837 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:41:59.511 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:42:07.952 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:46:59.573 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:47:08.068 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:51:59.664 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:52:08.179 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 19:56:59.724 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 19:57:08.245 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:01:59.790 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:02:08.308 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:06:59.867 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:07:08.369 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:11:59.886 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:12:08.433 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:16:59.926 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:17:08.496 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:21:59.961 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:22:08.558 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:27:00.053 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:27:08.614 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:32:00.142 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:32:08.665 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:37:00.151 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:37:08.717 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:42:00.161 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:42:08.768 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:47:00.218 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:47:08.821 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:52:00.305 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:52:08.856 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 20:57:00.395 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 20:57:08.895 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:02:00.398 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:02:08.944 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:07:00.467 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:07:08.994 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:12:00.477 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:12:09.045 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:17:00.544 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:17:09.094 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:22:00.549 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:22:09.142 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:27:00.606 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:27:09.192 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 21:28:01.413 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 18; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/af/777be2afa8884e1d09aa67b99a0eb0]
+Mar-31 21:28:01.483 [Actor Thread 20] WARN  nextflow.container.SingularityCache - Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+Mar-31 21:28:01.483 [Actor Thread 20] INFO  nextflow.container.SingularityCache - Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img]
+Mar-31 21:28:01.485 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 21:28:01.485 [Task submitter] INFO  nextflow.Session - [2c/675a0d] Submitted process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2)
+Mar-31 21:28:03.598 [Actor Thread 20] DEBUG nextflow.container.SingularityCache - Singularity pull complete image=https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0 path=/athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img
+Mar-31 21:32:00.628 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:32:09.525 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 21:37:00.696 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:37:09.573 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 21:42:00.734 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:42:09.623 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 21:47:00.738 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:47:09.670 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 21:52:00.762 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:52:09.719 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 21:57:00.809 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 21:57:09.768 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 22:02:00.866 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 22:02:09.817 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 22:07:00.938 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 22:07:09.865 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 22:12:01.003 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 22:12:09.911 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 22:17:01.101 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 22:17:09.960 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 22:17:58.853 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 17; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/2c/675a0dfe54f26d4aed35b1813ca361]
+Mar-31 22:17:58.861 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 22:17:58.862 [Task submitter] INFO  nextflow.Session - [91/49ae4d] Submitted process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1)
+Mar-31 22:22:01.183 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+Mar-31 22:22:10.903 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+Mar-31 22:27:01.233 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+Mar-31 22:27:10.952 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+Mar-31 22:30:38.447 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 16; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R1); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/91/49ae4d6278eb1f879b213865f77e38]
+Mar-31 22:30:38.456 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 22:30:38.457 [Task submitter] INFO  nextflow.Session - [9b/2af2f8] Submitted process > NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4)
+Mar-31 22:32:01.333 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:32:11.473 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 22:37:01.433 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:37:11.521 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 22:42:01.505 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:42:11.571 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 22:47:01.538 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:47:11.621 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 22:52:01.568 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:52:11.671 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 22:57:01.606 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 22:57:11.720 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 23:02:01.659 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 23:02:11.770 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 23:07:01.666 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 23:07:11.818 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 23:12:01.679 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 23:12:11.866 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+~> TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+~> TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 23:12:33.156 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 19; name: NFCORE_NANOSEQ:NANOSEQ:ALIGN_MINIMAP2:MINIMAP2_ALIGN (SGNex_A549_R4); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/9b/2af2f86ee7d6b9508981c566ddaf8c]
+Mar-31 23:12:33.163 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:12:33.163 [Task submitter] INFO  nextflow.Session - [3f/ceea2e] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3)
+Mar-31 23:14:47.008 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 20; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3f/ceea2efcbc3feb919bcedf6ead3688]
+Mar-31 23:14:47.015 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:14:47.015 [Task submitter] INFO  nextflow.Session - [b6/dc697d] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2)
+Mar-31 23:15:34.127 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 21; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/b6/dc697de95c8b0232bb599074493e9b]
+Mar-31 23:15:34.136 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:15:34.136 [Task submitter] INFO  nextflow.Session - [d3/ad0fe1] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1)
+Mar-31 23:15:47.652 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 22; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R1); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/d3/ad0fe13eb5d947455b353ab04e6633]
+Mar-31 23:15:47.659 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:15:47.659 [Task submitter] INFO  nextflow.Session - [c3/4cfe69] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R4)
+Mar-31 23:16:26.634 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 23; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_VIEW_BAM (SGNex_A549_R4); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/c3/4cfe69f74dc87608a63c4270cb8814]
+Mar-31 23:16:26.644 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:16:26.644 [Task submitter] INFO  nextflow.Session - [e7/1993bd] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R3)
+Mar-31 23:17:01.774 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 24; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R3); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/e7/1993bded56d7ec8e1f007963a5623e]
+Mar-31 23:17:12.653 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 25; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/52/d118d25f517731deaaccfb8b7eb8ff]
+~> TaskHandler[id: 26; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7b/f02dce6197345ab6f56d15ff092c28]
+~> TaskHandler[id: 27; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R4); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/33/6a6c63c63a9fef5bc2572881ec4d96]
+Mar-31 23:20:32.888 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 24; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/e7/1993bded56d7ec8e1f007963a5623e]
+Mar-31 23:20:32.896 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:20:32.897 [Task submitter] INFO  nextflow.Session - [52/d118d2] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R2)
+Mar-31 23:20:32.898 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:21:44.804 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 25; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/52/d118d25f517731deaaccfb8b7eb8ff]
+Mar-31 23:21:44.812 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:21:44.813 [Task submitter] INFO  nextflow.Session - [7b/f02dce] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R1)
+Mar-31 23:21:44.813 [TaskFinalizer-2] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:22:01.654 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 26; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R1); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/7b/f02dce6197345ab6f56d15ff092c28]
+Mar-31 23:22:01.664 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:22:01.665 [Task submitter] INFO  nextflow.Session - [33/6a6c63] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R4)
+Mar-31 23:22:01.665 [TaskFinalizer-3] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:22:01.853 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor local > tasks to be completed: 1 -- submitted tasks are shown below
+~> TaskHandler[id: 27; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R4); status: RUNNING; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/33/6a6c63c63a9fef5bc2572881ec4d96]
+Mar-31 23:22:12.669 [Task submitter] DEBUG n.processor.TaskPollingMonitor - %% executor local > tasks in the submission queue: 3 -- tasks to be submitted are shown below
+~> TaskHandler[id: 28; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R3); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3c/b75ae9fa720c9df6af556a386d2546]
+~> TaskHandler[id: 29; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R2); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ff/126cdc37177fec7d49d246cafa2829]
+~> TaskHandler[id: 30; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R1); status: NEW; exit: -; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/79/dc0603503f167305320bd1ad6c24e2]
+Mar-31 23:23:05.974 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 27; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT (SGNex_A549_R4); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/33/6a6c63c63a9fef5bc2572881ec4d96]
+Mar-31 23:23:05.979 [TaskFinalizer-4] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_SORT > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:23:05.980 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:23:05.980 [Task submitter] INFO  nextflow.Session - [3c/b75ae9] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R3)
+Mar-31 23:23:54.771 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 28; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R3); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/3c/b75ae9fa720c9df6af556a386d2546]
+Mar-31 23:23:54.778 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Mar-31 23:23:54.778 [Task submitter] INFO  nextflow.Session - [ff/126cdc] Submitted process > NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R2)
+Mar-31 23:23:54.779 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:23:54.779 [TaskFinalizer-5] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Mar-31 23:23:54.788 [Actor Thread 20] WARN  nextflow.container.SingularityCache - Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+Mar-31 23:23:54.788 [Actor Thread 20] INFO  nextflow.container.SingularityCache - Pulling Singularity image https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img]
+Mar-31 23:23:55.452 [Actor Thread 10] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=NFCORE_NANOSEQ:NANOSEQ:RNA_MODIFICATION_XPORE_M6ANET:NANOPOLISH_INDEX_EVENTALIGN (1); work-dir=null
+  error [nextflow.exception.ProcessUnrecoverableException]: Path value cannot be empty
+Mar-31 23:23:55.461 [Actor Thread 10] ERROR nextflow.processor.TaskProcessor - Execution aborted due to an unexpected error
+groovy.lang.MissingPropertyException: No such property: task for class: nextflow.script.dsl.ProcessDslV1
+Possible solutions: class
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.unwrap(ScriptBytecodeAdapter.java:68)
+	at org.codehaus.groovy.vmplugin.v8.IndyGuardsFiltersAndSignatures.unwrap(IndyGuardsFiltersAndSignatures.java:163)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_56314d2c57757f2a$_runScript_closure1$_closure4.doCall(Script_56314d2c57757f2a:6)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at org.codehaus.groovy.runtime.GStringUtil.writeToImpl(GStringUtil.java:89)
+	at org.codehaus.groovy.runtime.GStringImpl.writeTo(GStringImpl.java:96)
+	at groovy.lang.GString.toString(GString.java:121)
+	at org.codehaus.groovy.runtime.GStringImpl.toString(GStringImpl.java:349)
+	at nextflow.processor.LazyMap.resolveImpl(TaskConfig.groovy:707)
+	at nextflow.processor.LazyMap.resolveImpl(TaskConfig.groovy)
+	at nextflow.processor.LazyMap.resolve(TaskConfig.groovy:659)
+	at nextflow.processor.LazyMap.getValue(TaskConfig.groovy:726)
+	at nextflow.processor.LazyMap.get(TaskConfig.groovy:721)
+	at nextflow.processor.TaskConfig.get(TaskConfig.groovy:153)
+	at nextflow.processor.TaskConfig.getContainer(TaskConfig.groovy:438)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.containerInfo0(TaskRun.groovy:714)
+	at jdk.internal.reflect.GeneratedMethodAccessor195.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1339)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1094)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnCurrentN(ScriptBytecodeAdapter.java:97)
+	at nextflow.processor.TaskRun.this$dist$invoke$1(TaskRun.groovy)
+	at nextflow.processor.TaskRun$3.methodMissing(TaskRun.groovy)
+	at jdk.internal.reflect.GeneratedMethodAccessor194.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaClassImpl.invokeMissingMethod(MetaClassImpl.java:924)
+	at groovy.lang.MetaClassImpl.invokePropertyOrMissing(MetaClassImpl.java:1419)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1341)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1094)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun$3.apply(TaskRun.groovy:703)
+	at nextflow.processor.TaskRun$3.apply(TaskRun.groovy)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.containerInfo(TaskRun.groovy:700)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.getContainer(TaskRun.groovy:734)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.isContainerEnabled(TaskRun.groovy:800)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor.formatTaskError(TaskProcessor.groovy:1317)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor.resumeOrDie(TaskProcessor.groovy:1131)
+	at nextflow.processor.TaskProcessor.resumeOrDie(TaskProcessor.groovy)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor.handleException(TaskProcessor.groovy:1030)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1339)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1094)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnCurrentN(ScriptBytecodeAdapter.java:97)
+	at nextflow.processor.TaskProcessor.this$dist$invoke$1(TaskProcessor.groovy)
+	at nextflow.processor.TaskProcessor$TaskProcessorInterceptor.methodMissing(TaskProcessor.groovy)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaClassImpl.invokeMissingMethod(MetaClassImpl.java:924)
+	at groovy.lang.MetaClassImpl.invokePropertyOrMissing(MetaClassImpl.java:1419)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1341)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1094)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor$TaskProcessorInterceptor.onException(TaskProcessor.groovy:2458)
+	at groovyx.gpars.dataflow.operator.DataflowProcessor.fireOnException(DataflowProcessor.java:331)
+	at groovyx.gpars.dataflow.operator.DataflowProcessor.reportError(DataflowProcessor.java:293)
+	at groovyx.gpars.dataflow.operator.DataflowProcessorActor.reportException(DataflowProcessorActor.java:125)
+	at groovyx.gpars.dataflow.operator.DataflowOperatorActor.startTask(DataflowOperatorActor.java:122)
+	at groovyx.gpars.dataflow.operator.ForkingDataflowOperatorActor.access$001(ForkingDataflowOperatorActor.java:35)
+	at groovyx.gpars.dataflow.operator.ForkingDataflowOperatorActor$1.run(ForkingDataflowOperatorActor.java:58)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Mar-31 23:23:55.469 [Actor Thread 10] INFO  nextflow.Session - Execution cancelled -- Finishing pending tasks before exit
+Mar-31 23:23:55.473 [main] DEBUG nextflow.Session - Session await > all processes finished
+Mar-31 23:23:55.477 [Actor Thread 23] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT; work-dir=null
+  error [java.lang.InterruptedException]: java.lang.InterruptedException
+Mar-31 23:23:55.477 [Actor Thread 4] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:BAM_STATS_SAMTOOLS:SAMTOOLS_STATS; work-dir=null
+  error [java.lang.InterruptedException]: java.lang.InterruptedException
+Mar-31 23:23:55.483 [Actor Thread 21] DEBUG nextflow.sort.BigSort - Sort completed -- entries: 2; slices: 1; internal sort time: 0.003 s; external sort time: 0.001 s; total time: 0.004 s
+Mar-31 23:23:55.484 [Actor Thread 21] DEBUG nextflow.file.FileCollector - >> temp file exists? false
+Mar-31 23:23:55.484 [Actor Thread 21] DEBUG nextflow.file.FileCollector - Missed collect-file cache -- cause: java.nio.file.NoSuchFileException: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/c4e8df154eb05648ecb3715afd119548
+Mar-31 23:23:55.512 [Actor Thread 21] DEBUG nextflow.file.FileCollector - Saved collect-files list to: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/collect-file/c4e8df154eb05648ecb3715afd119548
+Mar-31 23:23:55.514 [Actor Thread 21] DEBUG nextflow.file.FileCollector - Deleting file collector temp dir: /tmp/nxf-17633327041325128744
+Mar-31 23:24:10.740 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 29; name: NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX (SGNex_A549_R2); status: COMPLETED; exit: 0; error: -; workDir: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/ff/126cdc37177fec7d49d246cafa2829]
+Mar-31 23:24:10.741 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Mar-31 23:24:10.741 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Mar-31 23:24:10.748 [TaskFinalizer-6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<1:1>
+Mar-31 23:24:10.749 [TaskFinalizer-6] DEBUG nextflow.processor.TaskProcessor - Process NFCORE_NANOSEQ:NANOSEQ:BAM_SORT_INDEX_SAMTOOLS:SAMTOOLS_INDEX > Skipping output binding because one or more optional files are missing: fileoutparam<2:1>
+Mar-31 23:24:10.753 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Mar-31 23:24:10.755 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Mar-31 23:24:10.759 [main] INFO  nextflow.Nextflow - -[0;35m[nf-core/nanoseq][0;31m Pipeline completed with errors[0m-
+Mar-31 23:24:10.768 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=26; failedCount=0; ignoredCount=0; cachedCount=3; pendingCount=5; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=9h 34m 38s; failedDuration=0ms; cachedDuration=3m 56s;loadCpus=0; loadMemory=0; peakRunning=2; peakCpus=2; peakMemory=20 GB; ]
+Mar-31 23:24:10.961 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Mar-31 23:24:11.495 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Mar-31 23:24:11.584 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Mar-31 23:24:11.596 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Mar-31 23:24:11.669 [main] INFO  org.pf4j.AbstractPluginManager - Stop plugin 'nf-amazon@3.4.4'
+Mar-31 23:24:11.670 [main] DEBUG nextflow.plugin.BasePlugin - Plugin stopped nf-amazon
+Mar-31 23:24:11.673 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Mar-31 23:24:11.674 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

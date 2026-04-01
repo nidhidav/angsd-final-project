@@ -1,0 +1,1363 @@
+
+ N E X T F L O W   ~  version 25.10.4
+
+Launching `https://github.com/nf-core/nanoseq` [big_thompson] DSL2 - revision: 6e563e5436 [master]
+
+
+
+------------------------------------------------------
+                                        ,--./,-.
+        ___     __   __   __   ___     /,-._.--~'
+  |\ | |__  __ /  ` /  \ |__) |__         }  {
+  | \| |       \__, \__/ |  \ |___     \`-._,-`-,
+                                        `._,._,'
+  nf-core/nanoseq v3.1.0-g6e563e5
+------------------------------------------------------
+Core Nextflow options
+  revision            : master
+  runName             : big_thompson
+  containerEngine     : singularity
+  launchDir           : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore
+  workDir             : /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work
+  projectDir          : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq
+  userName            : nsd4002
+  profile             : singularity
+  configFiles         : /home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/nextflow.config, /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/lowmem_fastqc.config
+
+Input/output options
+  input               : samplesheet.csv
+  protocol            : directRNA
+  outdir              : ./results
+
+Demultiplexing options
+  skip_demultiplexing : true
+
+RNA fusion analysis options
+  jaffal_ref_dir      : null
+  skip_fusion_analysis: true
+
+Reference genome options
+  igenomes_base       : s3://ngi-igenomes/igenomes/
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+------------------------------------------------------
+If you use nf-core/nanoseq for your analysis please cite:
+
+* The pipeline
+  https://doi.org/10.5281/zenodo.5740870
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/nanoseq/blob/master/CITATIONS.md
+------------------------------------------------------
+WARN: The `echo` directive has been deprecated - use `debug` instead
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 7 more processes waiting for tasks…
+
+[-        ] NFC…UT_CHECK:SAMPLESHEET_CHECK -
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[-        ] NFC…Q_NANOPLOT_FASTQC:NANOPLOT -
+[-        ] NFC…STQ_NANOPLOT_FASTQC:FASTQC -
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 1, cached: 1
+[bc/661f5a] NFC…TQC:FASTQC (SGNex_A549_R1) | 1 of 1, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 2, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 2, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 3, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 3, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 4, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 4, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES -
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 1
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 4, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 3
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (1)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[10/932148] NFC…C:NANOPLOT (SGNex_A549_R1) | 1 of 4, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 1 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (2)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[5a/1b9de3] NFC…C:NANOPLOT (SGNex_A549_R2) | 1 of 4, cached: 1
+[d6/494c4c] NFC…TQC:FASTQC (SGNex_A549_R2) | 2 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (3)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[5a/1b9de3] NFC…C:NANOPLOT (SGNex_A549_R2) | 2 of 4, cached: 1
+[ff/b1513b] NFC…TQC:FASTQC (SGNex_A549_R3) | 2 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (4)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[06/9d3350] NFC…C:NANOPLOT (SGNex_A549_R3) | 2 of 4, cached: 1
+[ff/b1513b] NFC…TQC:FASTQC (SGNex_A549_R3) | 3 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (4)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[06/9d3350] NFC…C:NANOPLOT (SGNex_A549_R3) | 2 of 4, cached: 1
+[ff/b1513b] NFC…TQC:FASTQC (SGNex_A549_R3) | 3 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (5)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[06/9d3350] NFC…C:NANOPLOT (SGNex_A549_R3) | 3 of 4, cached: 1
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 3 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (5)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[06/9d3350] NFC…C:NANOPLOT (SGNex_A549_R3) | 3 of 4, cached: 1
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 3 of 4, cached: 1
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (6)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 3 of 4, cached: 1
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (6)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 3 of 4, cached: 1
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[-        ] NFC…PARE_GENOME:SAMTOOLS_FAIDX | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (7)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[7a/d69138] NFC…SAMTOOLS_FAIDX (genome.fa) | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (8)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[ba/2fd924] NFC…SAMTOOLS_FAIDX (genome.fa) | 0 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (8)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[7a/d69138] NFC…SAMTOOLS_FAIDX (genome.fa) | 1 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (9)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[-        ] NFC…ARE_GENOME:GET_CHROM_SIZES | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[9b/14a27f] NFC…SAMTOOLS_FAIDX (genome.fa) | 2 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (10)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[9b/14a27f] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (10)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 0 of 1
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[9b/14a27f] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (11)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (11)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (11)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX -
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (11)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 3 of 4
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_INDEX | 0 of 1
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (12)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 0 of 1
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (12)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 0 of 1
+[-        ] NFC…GN_MINIMAP2:MINIMAP2_ALIGN -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/minimap2:2.17--hed695b0_3 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-minimap2-2.17--hed695b0_3.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (13)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[af/777be2] NFC…MAP2_ALIGN (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+
+
+executor >  local (14)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[2c/675a0d] NFC…MAP2_ALIGN (SGNex_A549_R2) | 1 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (14)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[2c/675a0d] NFC…MAP2_ALIGN (SGNex_A549_R2) | 1 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM -
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (14)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[2c/675a0d] NFC…MAP2_ALIGN (SGNex_A549_R2) | 1 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM | 0 of 1
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/samtools:1.15.1--h1170115_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-samtools-1.15.1--h1170115_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (15)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[2c/675a0d] NFC…MAP2_ALIGN (SGNex_A549_R2) | 2 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM | 0 of 2
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+
+
+executor >  local (16)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 3 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM | 0 of 3
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+
+
+executor >  local (16)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 3 of 4
+[-        ] NFC…SAMTOOLS:SAMTOOLS_VIEW_BAM | 0 of 3
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (17)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[3f/ceea2e] NFC…S_VIEW_BAM (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (17)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[3f/ceea2e] NFC…S_VIEW_BAM (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT -
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (18)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[b6/dc697d] NFC…S_VIEW_BAM (SGNex_A549_R2) | 1 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT | 0 of 1
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (19)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[d3/ad0fe1] NFC…S_VIEW_BAM (SGNex_A549_R1) | 2 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT | 0 of 1
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (19)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[d3/ad0fe1] NFC…S_VIEW_BAM (SGNex_A549_R1) | 2 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT | 0 of 2
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (20)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 3 of 4
+[-        ] NFC…DEX_SAMTOOLS:SAMTOOLS_SORT | 0 of 3
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (21)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[e7/1993bd] NFC…TOOLS_SORT (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX -
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (22)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[e7/1993bd] NFC…TOOLS_SORT (SGNex_A549_R3) | 1 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX | 0 of 1
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (22)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[e7/1993bd] NFC…TOOLS_SORT (SGNex_A549_R3) | 1 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX | 0 of 1
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (23)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[7b/f02dce] NFC…TOOLS_SORT (SGNex_A549_R1) | 1 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX | 0 of 1
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (23)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[52/d118d2] NFC…TOOLS_SORT (SGNex_A549_R2) | 2 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX | 0 of 2
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (24)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[7b/f02dce] NFC…TOOLS_SORT (SGNex_A549_R1) | 3 of 4
+[-        ] NFC…EX_SAMTOOLS:SAMTOOLS_INDEX | 0 of 3
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (25)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[33/6a6c63] NFC…TOOLS_SORT (SGNex_A549_R4) | 4 of 4 ✔
+[3c/b75ae9] NFC…OOLS_INDEX (SGNex_A549_R3) | 0 of 4
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS -
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+
+executor >  local (26)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[33/6a6c63] NFC…TOOLS_SORT (SGNex_A549_R4) | 4 of 4 ✔
+[3c/b75ae9] NFC…OOLS_INDEX (SGNex_A549_R3) | 1 of 4
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS | 0 of 1
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+
+executor >  local (26)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[33/6a6c63] NFC…TOOLS_SORT (SGNex_A549_R4) | 4 of 4 ✔
+[3c/b75ae9] NFC…OOLS_INDEX (SGNex_A549_R3) | 1 of 4
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS -
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS | 0 of 1
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img]
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+ERROR ~ No such variable: task
+
+ -- Check script '/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/nanopolish_index_eventalign.nf' at line: 6 or see '.nextflow.log' file for more details
+
+executor >  local (26)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[33/6a6c63] NFC…TOOLS_SORT (SGNex_A549_R4) | 4 of 4 ✔
+[3c/b75ae9] NFC…OOLS_INDEX (SGNex_A549_R3) | 1 of 4
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS | 0 of 1
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img]
+Execution cancelled -- Finishing pending tasks before exit
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+ERROR ~ No such variable: task
+
+ -- Check script '/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/nanopolish_index_eventalign.nf' at line: 6 or see '.nextflow.log' file for more details
+
+executor >  local (26)
+[44/d6d00e] NFC…ET_CHECK (samplesheet.csv) | 1 of 1, cached: 1 ✔
+[b4/5d7fe7] NFC…C:NANOPLOT (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[f2/c8e7fb] NFC…TQC:FASTQC (SGNex_A549_R4) | 4 of 4, cached: 1 ✔
+[ab/b6d2df] NFC…ET_CHROM_SIZES (genome.fa) | 1 of 1 ✔
+[-        ] NFC…SEQ:PREPARE_GENOME:GTF2BED -
+[2c/a58ebc] NFC…SAMTOOLS_FAIDX (genome.fa) | 4 of 4 ✔
+[21/fc6237] NFC…MINIMAP2_INDEX (genome.fa) | 1 of 1 ✔
+[9b/2af2f8] NFC…MAP2_ALIGN (SGNex_A549_R4) | 4 of 4 ✔
+[c3/4cfe69] NFC…S_VIEW_BAM (SGNex_A549_R4) | 4 of 4 ✔
+[33/6a6c63] NFC…TOOLS_SORT (SGNex_A549_R4) | 4 of 4 ✔
+[ff/126cdc] NFC…OOLS_INDEX (SGNex_A549_R2) | 2 of 4
+[-        ] NFC…TS_SAMTOOLS:SAMTOOLS_STATS | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_FLAGSTAT | 0 of 1
+[-        ] NFC…SAMTOOLS:SAMTOOLS_IDXSTATS | 0 of 1
+[-        ] NFC…_BIGWIG:BEDTOOLS_GENOMECOV -
+[-        ] NFC…GWIG:UCSC_BEDGRAPHTOBIGWIG -
+[-        ] NFC…CSC_BIGBED:BEDTOOLS_BAMBED -
+[-        ] NFC…_BIGBED:UCSC_BED12TOBIGBED -
+[-        ] NFCORE_NANOSEQ:NANOSEQ:BAMBU   -
+[-        ] NFC…NTIAL_DESEQ2_DEXSEQ:DESEQ2 -
+Plus 8 more processes waiting for tasks…
+Pulling Singularity image https://depot.galaxyproject.org/singularity/bedtools:2.29.2--hc088bd4_0 [cache /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity/depot.galaxyproject.org-singularity-bedtools-2.29.2--hc088bd4_0.img]
+Execution cancelled -- Finishing pending tasks before exit
+-[nf-core/nanoseq] Pipeline completed with errors-
+WARN: Singularity cache directory has not been defined -- Remote image will be stored in the path: /athena/cayuga_0019/scratch/nsd4002/final_project/angsd-final-project/nanopore/work/singularity -- Use the environment variable NXF_SINGULARITY_CACHEDIR to specify a different location
+ERROR ~ No such variable: task
+
+ -- Check script '/home/fs01/nsd4002/.nextflow/assets/nf-core/nanoseq/modules/local/nanopolish_index_eventalign.nf' at line: 6 or see '.nextflow.log' file for more details
+
